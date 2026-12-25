@@ -5,7 +5,7 @@
 - **Autoría:** Blanca Hernández Pardo (Universidad Pontificia Comillas), ORCID [0000-0001-9005-7577](https://orcid.org/0000-0001-9005-7577)
 - **Licencia:** CC BY 4.0 (véase [`LICENSE`](LICENSE))
 - **Versión:** 1.0.0
-- **DOI:** [pendiente]
+- **DOI:** [10.5281/zenodo.25641468](https://doi.org/10.5281/zenodo.25641468)
 
 ## 1. Relación con el primer repositorio
 

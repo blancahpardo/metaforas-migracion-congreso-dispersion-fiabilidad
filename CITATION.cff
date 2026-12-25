@@ -4,6 +4,7 @@ title: "Metáforas de la migración en el Congreso de los Diputados (2015-2023):
 abstract: "Continuación del conjunto de datos «Metáforas de la migración en el Congreso de los Diputados (2015-2023)» (https://doi.org/10.5281/zenodo.25397967). A partir de los mismos 928 candidatos codificados (557 metafóricos y 371 de la categoría de control) de ParlaMint-ES 5.0, añade el cruce con el grupo parlamentario y el orador seudonimizado, los contrastes entre periodos con G², razón de tasas, corrección de Holm y remuestreo por sesiones y oradores, las pruebas de sensibilidad, la función de las 95 menciones, la estimación de la exhaustividad del detector y un test-retest intracodificadora de 80 casos."
 type: dataset
 version: 1.0.0
+doi: 10.5281/zenodo.25641468
 license: CC-BY-4.0
 keywords:
   - migración
