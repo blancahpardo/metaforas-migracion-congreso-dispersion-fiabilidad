@@ -1,0 +1,32 @@
+Test-retest intracodificadora: resultado
+
+== 1_Metaforas: 40 casos codificados
+   acuerdo observado = 97.5%; kappa de Cohen = 0.96 (IC 95 % = 0.87-1.00) -> acuerdo alto (fiabilidad buena)
+   matriz (filas = codificación del artículo; columnas = test-retest):
+          U    M    L
+     U   20    0    0
+     M    0   10    0
+     L    1    0    9
+   subconjunto léxico del ataque (n = 15): acuerdo = 100.0%; kappa = 1.00
+   discrepancias: T018 (L -> U)
+
+== 2_Funcion_mencion: 15 casos codificados
+   acuerdo observado = 93.3%; kappa de Cohen = 0.90 (IC 95 % = 0.67-1.00) -> acuerdo alto (fiabilidad buena)
+   matriz (filas = codificación del artículo; columnas = test-retest):
+          R    C    D
+     R    5    0    0
+     C    1    4    0
+     D    0    0    5
+   discrepancias: T042 (C -> R)
+
+== 3_Acogida: 25 casos codificados
+   acuerdo observado = 96.0%; kappa de Cohen = 0.94 (IC 95 % = 0.81-1.00) -> acuerdo alto (fiabilidad buena)
+   matriz (filas = codificación del artículo; columnas = test-retest):
+          H    R    I    V    L
+     H    8    0    1    0    0
+     R    0    4    0    0    0
+     I    0    0    9    0    0
+     V    0    0    0    1    0
+     L    0    0    0    0    2
+   discrepancias: T057 (H -> I)
+

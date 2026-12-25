@@ -1,0 +1,55 @@
+== Léxico de ataque (U) por año, grupo y condición
+ por año [('2015', 1), ('2019', 1), ('2020', 2), ('2022', 41)]
+ 2022 por grupo [('PSOE', 16), ('Vox', 13), ('PP', 7), ('Cs', 2), ('PP-Foro', 1), ('UP', 1), ('EAJ-PNV', 1)]
+ 2022 por condición [('Opposition', 24), ('Coalition', 17)]
+ oradores distintos (2022) 12
+== Marcada B sin léxico de ataque, por grupo [('Vox', 43), ('PP', 8), ('PP-Foro', 3), ('Cs', 2), ('UP', 1), ('CCa-PNC-NC', 1), ('PSOE', 1)]
+== invasión: U por grupo [('Vox', 22), ('PP-Foro', 1), ('PP', 1)]
+== invasión: M por grupo [('PSOE', 13), ('UP', 6), ('EAJ-PNV', 4), ('ERC-CATSÍ', 3), ('ECP-GeC', 3), ('Amaiur', 2), ('Cs', 2), ('Más País-Equo', 2), ('EH Bildu', 2), ('-', 1), ('Vox', 1), ('ERC-S', 1)]
+== Marcada por lema y grupo (B)
+   invasión 24 [('Vox', 22), ('PP-Foro', 1), ('PP', 1)]
+   avalancha 19 [('Vox', 14), ('PP', 3), ('PP-Foro', 2)]
+   asalto 15 [('Vox', 7), ('PP', 5), ('PSOE', 2), ('PP-Foro', 1)]
+   ataque 15 [('PSOE', 12), ('Vox', 2), ('Cs', 1)]
+   asaltar 13 [('Vox', 6), ('PP', 2), ('PSOE', 2), ('UP', 1)]
+   oleada 5 [('Cs', 2), ('PSOE', 1), ('Vox', 1), ('PP', 1)]
+   manada 3 [('Vox', 3)]
+   invadir 2 [('Vox', 1), ('PP', 1)]
+   desbordamiento 2 [('PP', 2)]
+   invasor 1 [('Vox', 1)]
+   ola 1 [('UP', 1)]
+   goteo 1 [('CCa-PNC-NC', 1)]
+   saturación 1 [('Vox', 1)]
+== Menciones B por grupo [('PSOE', 12), ('EAJ-PNV', 8), ('UP', 8), ('Vox', 5), ('ECP-GeC', 4), ('JxCat-Junts', 3), ('PP', 3), ('Cs', 3), ('Más País-Equo', 2), ('EH Bildu', 2), ('ERC-S', 2), ('-', 1)]
+
+== Repertorio canario (formas leídas, ahora contadas): apariciones por subconjunto y grupo
+  cárcel        Canarias=11 resto=57  grupos=[('PSOE', 12), ('UP', 12), ('EAJ-PNV', 8), ('PP', 7), ('-', 6), ('Vox', 6)]
+  polvorín      Canarias=1 resto=1  grupos=[('CCa-PNC-NC', 1), ('UPyD', 1)]
+  volcán        Canarias=11 resto=7  grupos=[('Vox', 11), ('PSOE', 5), ('CCa-PNC-NC', 1), ('EAJ-PNV', 1)]
+  frontera sur  Canarias=27 resto=74  grupos=[('UP', 18), ('CUP-PR', 17), ('Vox', 14), ('PSOE', 11), ('EAJ-PNV', 8), ('ERC-S', 8)]
+  ratonera      Canarias=0 resto=3  grupos=[('ERC-S', 3)]
+  drama humano  Canarias=2 resto=14  grupos=[('EAJ-PNV', 4), ('BNG', 2), ('Cs', 2), ('PP', 2), ('CCa-PNC-NC', 1), ('CiU', 1)]
+  Contextos de «cárcel» en el subconjunto canario:
+   2018-06-27 PP           …recia quienes gobiernan con los fascistas o que es usted, señor Iglesias, quien va a ver a los fascistas a la cárcel, como hizo en el día de ayer. [[Aplausos]] Así que, por favor, basta …
+   2020-12-03 PP           …ría formular aquí, que se debería votar aquí y no tratarse en los vis a vis del señor Rufián cuando visita la cárcel de Estremera. [[Aplausos]] Pues bien, en ese afán de profundizar en l…
+   2021-02-03 Cs           …a, para qué queremos más. Es verdad que el señor Marlaska está más interesado en acercar presos etarras a las cárceles vascas o en disputar liderazgos con alguna compañera de gabinete que …
+   2021-02-24 CCa-PNC-NC   …n, afrenta. No hay palabras para lo que ustedes están haciendo en Canarias. Han convertido a las islas en una cárcel para retener a miles de migrantes hacinados en campos de internamient…
+   2021-05-12 NC-CCa-PNC   …centros en Canarias, que ya le adelanto que rechazamos y continuaremos rechazando; convertir a Canarias en la cárcel de un conjunto de personas que no se quieren quedar allí - y me atrev…
+   2021-06-30 EAJ-PNV      …ta - estas son palabras literales, voy a utilizar palabras literales -, que vuelvan a donde deben estar, a la cárcel. Y, claro, por eso se presentan recursos. Bueno, yo tengo que decir q…
+   2022-02-16 PP           … peor de todo, el jefe de la banda que causó la muerte de dos jóvenes en Madrid seguía dando órdenes desde la cárcel, con teléfono móvil incluido. Se nota que este preso no era de ETA, q…
+   2022-07-12 Vox          …cebra y procurar que esos criminales que desprecian tanto a las mujeres como a los homosexuales vuelvan a las cárceles de sus países y no vean nunca más la luz del sol, como ha propuesto, …
+   2022-10-05 -            …Me imagino que ha sido un abuso del lenguaje llamar cárceles a los centros de acogida que mantiene el ministerio con la Cruz Roja,…
+   2022-10-05 -            …ja, con Accem, con la Cruz Blanca y con un montón de ONG con las que trabajamos conjuntamente. Les ha llamado cárceles a los centros de acogida, cuando han sido evaluados por la Comisión E…
+   2022-10-05 -            …En este momento nuestro sistema de acogida, esos centros de acogida de los inmigrantes, a los que usted llama cárceles - me gustaría que los visitara para que pudiera venir aquí y rectific…
+
+== Grupos que intervienen en el subconjunto canario (intervenciones)
+   [('PP', 35), ('Vox', 29), ('PSOE', 26), ('CCa-PNC-NC', 11), ('-', 8), ('Cs', 7), ('NC-CCa-PNC', 5), ('UP', 4), ('CC-NC-PNC', 3), ('EAJ-PNV', 3), ('EH Bildu', 3), ('ERC-S', 3)]
+  «hacinados como ganado»: 2020-11-18 PP
+  «¿De qué invasión?»: 2021-05-18 EH Bildu
+  «hacinados como ganado»: 2022-09-21 PP
+
+== Exhaustividad (a): apariciones del inventario en el subcorpus no recogidas como candidatas: 754
+  por dominio: [('guerra', 289), ('mercancia', 172), ('agua', 130), ('presion', 110), ('animal', 34), ('parasito', 12), ('alimana', 7)]
+
+== Exhaustividad (b): intervenciones fuera del subcorpus examinadas: 31707; formas marcadas junto a un referente: 7
+  por año: [('2018', 1), ('2020', 1), ('2021', 2), ('2022', 2), ('2023', 1)]

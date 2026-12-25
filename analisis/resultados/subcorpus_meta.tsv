@@ -1,0 +1,1033 @@
+id	fecha	anio	legislatura	tema_cap	canarias	palabras	speaker	party	party_name	status	role	minister	gender	session	n_ref	ucrania
+ParlaMint-ES_2015-02-24-CD150224.u13	2015-02-24	2015	10	macro	no	1911	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-02-24-CD150224	0	0
+ParlaMint-ES_2015-02-24-CD150224.u37	2015-02-24	2015	10	macro	no	6874	od5793f11	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-02-24-CD150224	1	0
+ParlaMint-ES_2015-02-25-CD150225.u18	2015-02-25	2015	10	mixed	no	1347	o634857b1	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-02-25-CD150225	1	0
+ParlaMint-ES_2015-02-26-CD150226.u25	2015-02-26	2015	10	civil	no	2081	o17323ec6	PP-EU	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2015-02-26-CD150226	0	0
+ParlaMint-ES_2015-03-10-CD150310.u20	2015-03-10	2015	10	healt	no	788	o15561c07	IZQ-PLU	Izquierda Plural	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-10-CD150310	4	0
+ParlaMint-ES_2015-03-10-CD150310.u24	2015-03-10	2015	10	healt	no	709	oe3a0f8cf	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-03-10-CD150310	2	0
+ParlaMint-ES_2015-03-10-CD150310.u46	2015-03-10	2015	10	healt	no	896	odb60078b	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-03-10-CD150310	0	0
+ParlaMint-ES_2015-03-11-CD150311.u41	2015-03-11	2015	10	immig	no	180	o4c656dfc	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-11-CD150311	0	0
+ParlaMint-ES_2015-03-11-CD150311.u43	2015-03-11	2015	10	immig	no	199	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-03-11-CD150311	0	0
+ParlaMint-ES_2015-03-11-CD150311.u47	2015-03-11	2015	10	immig	no	197	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-03-11-CD150311	0	0
+ParlaMint-ES_2015-03-11-CD150311.u75	2015-03-11	2015	10	immig	no	102	o7679ee92	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-11-CD150311	3	0
+ParlaMint-ES_2015-03-11-CD150311.u79	2015-03-11	2015	10	mixed	no	257	o7679ee92	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-11-CD150311	2	0
+ParlaMint-ES_2015-03-26-CD150326.u96	2015-03-26	2015	10	immig	no	1643	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-26-CD150326	2	0
+ParlaMint-ES_2015-03-26-CD150326.u100	2015-03-26	2015	10	lawcr	no	1408	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-26-CD150326	1	0
+ParlaMint-ES_2015-03-26-CD150326.u104	2015-03-26	2015	10	lawcr	no	1866	o97b2574e	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-26-CD150326	3	0
+ParlaMint-ES_2015-03-26-CD150326.u116	2015-03-26	2015	10	immig	no	671	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-03-26-CD150326	1	0
+ParlaMint-ES_2015-03-26-CD150326.u120	2015-03-26	2015	10	immig	no	126	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-26-CD150326	0	0
+ParlaMint-ES_2015-03-26-CD150326.u122	2015-03-26	2015	10	immig	no	129	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-03-26-CD150326	0	0
+ParlaMint-ES_2015-04-15-CD150415.u2	2015-04-15	2015	10	inter	no	4671	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-15-CD150415	0	1
+ParlaMint-ES_2015-04-15-CD150415.u24	2015-04-15	2015	10	inter	no	3205	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-15-CD150415	1	1
+ParlaMint-ES_2015-04-15-CD150415.u30	2015-04-15	2015	10	immig	no	144	o11daee82	ERC-RI.cat	Esquerra Republicana de Catalunya - Reagrupament Independentista	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-15-CD150415	0	0
+ParlaMint-ES_2015-04-15-CD150415.u46	2015-04-15	2015	10	immig	no	543	o87fc3b4e	GB	Geroa Bai	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-04-15-CD150415	0	0
+ParlaMint-ES_2015-04-15-CD150415.u50	2015-04-15	2015	10	inter	no	10244	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-15-CD150415	0	1
+ParlaMint-ES_2015-04-15-CD150415.u67	2015-04-15	2015	10	immig	no	150	ob7a05f70	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-04-15-CD150415	1	0
+ParlaMint-ES_2015-04-22-CD150422.u42	2015-04-22	2015	10	immig	no	30	o280bdf40	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-22-CD150422	1	0
+ParlaMint-ES_2015-04-22-CD150422.u44	2015-04-22	2015	10	immig	no	219	o4a8d9140	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-22-CD150422	3	0
+ParlaMint-ES_2015-04-22-CD150422.u46	2015-04-22	2015	10	immig	no	351	o280bdf40	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-22-CD150422	0	0
+ParlaMint-ES_2015-04-22-CD150422.u48	2015-04-22	2015	10	immig	no	226	o4a8d9140	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-22-CD150422	2	0
+ParlaMint-ES_2015-04-22-CD150422.u150	2015-04-22	2015	10	immig	no	1679	o8904e266	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-04-22-CD150422	1	0
+ParlaMint-ES_2015-04-22-CD150422.u152	2015-04-22	2015	10	labor	no	2005	o53e4dc47	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2015-04-22-CD150422	0	0
+ParlaMint-ES_2015-04-28-CD150428.u31	2015-04-28	2015	10	envir	no	1158	oa19dea32	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-04-28-CD150428	3	0
+ParlaMint-ES_2015-04-28-CD150428.u84	2015-04-28	2015	10	immig	no	1203	of1ceb3ac	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-04-28-CD150428	0	0
+ParlaMint-ES_2015-04-28-CD150428.u90	2015-04-28	2015	10	immig	no	341	ode948246	Compromís-Q	Comprommís-Q	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-28-CD150428	0	0
+ParlaMint-ES_2015-04-28-CD150428.u96	2015-04-28	2015	10	labor	no	404	o50273033	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-04-28-CD150428	0	0
+ParlaMint-ES_2015-05-26-CD150526.u15	2015-05-26	2015	10	healt	no	928	of4ab4df6	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-05-26-CD150526	3	0
+ParlaMint-ES_2015-05-26-CD150526.u19	2015-05-26	2015	10	healt	no	1472	odb60078b	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-05-26-CD150526	1	0
+ParlaMint-ES_2015-05-27-CD150527.u38	2015-05-27	2015	10	immig	no	396	o93d4c70e	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-05-27-CD150527	1	0
+ParlaMint-ES_2015-05-27-CD150527.u40	2015-05-27	2015	10	immig	no	422	o4a8d9140	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-05-27-CD150527	2	0
+ParlaMint-ES_2015-05-27-CD150527.u135	2015-05-27	2015	10	immig	no	64	o5004d71d	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-05-27-CD150527	0	0
+ParlaMint-ES_2015-05-27-CD150527.u146	2015-05-27	2015	10	immig	no	1912	o5de9b0f4	ICV	Iniciativa per Catalunya Verds	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-05-27-CD150527	15	0
+ParlaMint-ES_2015-05-27-CD150527.u148	2015-05-27	2015	10	immig	si	2299	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-05-27-CD150527	8	0
+ParlaMint-ES_2015-05-27-CD150527.u150	2015-05-27	2015	10	immig	no	207	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-05-27-CD150527	0	0
+ParlaMint-ES_2015-05-27-CD150527.u152	2015-05-27	2015	10	immig	no	928	o5de9b0f4	ICV	Iniciativa per Catalunya Verds	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-05-27-CD150527	7	0
+ParlaMint-ES_2015-05-27-CD150527.u154	2015-05-27	2015	10	immig	no	1142	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-05-27-CD150527	0	0
+ParlaMint-ES_2015-05-28-CD150528.u84	2015-05-28	2015	10	welfa	no	1398	o3257be5f	IZQ-PLU	Izquierda Plural	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-05-28-CD150528	1	0
+ParlaMint-ES_2015-06-10-CD150610.u72	2015-06-10	2015	10	immig	no	203	o24eae031	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-06-10-CD150610	2	0
+ParlaMint-ES_2015-06-10-CD150610.u158	2015-06-10	2015	10	immig	no	1366	o5de9b0f4	ICV	Iniciativa per Catalunya Verds	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	5	0
+ParlaMint-ES_2015-06-10-CD150610.u160	2015-06-10	2015	10	immig	no	564	o780667de	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-06-10-CD150610	2	0
+ParlaMint-ES_2015-06-10-CD150610.u162	2015-06-10	2015	10	immig	no	288	ode948246	Compromís-Q	Comprommís-Q	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	4	0
+ParlaMint-ES_2015-06-10-CD150610.u164	2015-06-10	2015	10	immig	si	390	o0c6e857d	CC-NC-PNC	Coalición Canaria-Nueva Canaria-Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-06-10-CD150610	2	0
+ParlaMint-ES_2015-06-10-CD150610.u166	2015-06-10	2015	10	immig	no	395	oce0b1cd4	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	2	0
+ParlaMint-ES_2015-06-10-CD150610.u168	2015-06-10	2015	10	immig	no	1014	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	4	0
+ParlaMint-ES_2015-06-10-CD150610.u172	2015-06-10	2015	10	immig	no	937	o0d686d11	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-06-10-CD150610	4	0
+ParlaMint-ES_2015-06-10-CD150610.u174	2015-06-10	2015	10	immig	no	50	o0d686d11	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-06-10-CD150610	0	0
+ParlaMint-ES_2015-06-10-CD150610.u176	2015-06-10	2015	10	immig	si	505	of58e698f	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	2	0
+ParlaMint-ES_2015-06-10-CD150610.u178	2015-06-10	2015	10	immig	si	1036	of930cd01	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	8	0
+ParlaMint-ES_2015-06-10-CD150610.u182	2015-06-10	2015	10	immig	no	217	of930cd01	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	0	0
+ParlaMint-ES_2015-06-10-CD150610.u186	2015-06-10	2015	10	immig	no	24	o5de9b0f4	ICV	Iniciativa per Catalunya Verds	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	1	0
+ParlaMint-ES_2015-06-10-CD150610.u209	2015-06-10	2015	10	immig	no	83	o3766558f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-10-CD150610	0	0
+ParlaMint-ES_2015-06-11-CD150611.u14	2015-06-11	2015	10	immig	no	979	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-11-CD150611	0	0
+ParlaMint-ES_2015-06-11-CD150611.u18	2015-06-11	2015	10	immig	no	701	o15561c07	IZQ-PLU	Izquierda Plural	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-11-CD150611	0	0
+ParlaMint-ES_2015-06-11-CD150611.u20	2015-06-11	2015	10	immig	no	1271	o6296557a	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-11-CD150611	0	0
+ParlaMint-ES_2015-06-11-CD150611.u22	2015-06-11	2015	10	immig	no	1286	o24eae031	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-06-11-CD150611	5	0
+ParlaMint-ES_2015-06-11-CD150611.u24	2015-06-11	2015	10	immig	no	1611	o1600f546	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-11-CD150611	0	0
+ParlaMint-ES_2015-06-23-CD150623.u46	2015-06-23	2015	10	inter	no	604	o70a0e601	EUiA	Esquerra Unida i Alternativa	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-23-CD150623	3	0
+ParlaMint-ES_2015-06-23-CD150623.u54	2015-06-23	2015	10	inter	no	619	o5d3f1e14	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-23-CD150623	4	1
+ParlaMint-ES_2015-06-23-CD150623.u58	2015-06-23	2015	10	inter	no	1133	o14eb0d8c	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-06-23-CD150623	4	1
+ParlaMint-ES_2015-06-23-CD150623.u62	2015-06-23	2015	10	inter	si	1952	o4a8d9140	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-23-CD150623	0	0
+ParlaMint-ES_2015-06-23-CD150623.u68	2015-06-23	2015	10	immig	no	141	o70a0e601	EUiA	Esquerra Unida i Alternativa	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-06-23-CD150623	1	0
+ParlaMint-ES_2015-07-07-CD150707.u2	2015-07-07	2015	10	macro	no	6271	oeea7f37b	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-07-07-CD150707	0	0
+ParlaMint-ES_2015-07-08-CD150708.u87	2015-07-08	2015	10	immig	no	366	oce0b1cd4	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-08-CD150708	1	0
+ParlaMint-ES_2015-07-08-CD150708.u89	2015-07-08	2015	10	immig	no	317	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-07-08-CD150708	0	0
+ParlaMint-ES_2015-07-08-CD150708.u157	2015-07-08	2015	10	defen	no	2558	o93158872	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2015-07-08-CD150708	0	0
+ParlaMint-ES_2015-07-15-CD150715.u2	2015-07-15	2015	10	inter	no	6182	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	0	0
+ParlaMint-ES_2015-07-15-CD150715.u4	2015-07-15	2015	10	inter	no	3367	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	6	0
+ParlaMint-ES_2015-07-15-CD150715.u8	2015-07-15	2015	10	inter	no	1835	od5793f11	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	5	0
+ParlaMint-ES_2015-07-15-CD150715.u16	2015-07-15	2015	10	macro	no	2804	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	2	0
+ParlaMint-ES_2015-07-15-CD150715.u22	2015-07-15	2015	10	immig	no	560	o634857b1	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-07-15-CD150715	0	0
+ParlaMint-ES_2015-07-15-CD150715.u24	2015-07-15	2015	10	immig	si	819	o0c6e857d	CC-NC-PNC	Coalición Canaria-Nueva Canaria-Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-07-15-CD150715	2	0
+ParlaMint-ES_2015-07-15-CD150715.u29	2015-07-15	2015	10	immig	no	639	oc9a6b26b	UPN	Unión del Pueblo Navarro	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	0	0
+ParlaMint-ES_2015-07-15-CD150715.u33	2015-07-15	2015	10	inter	si	9555	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	1	0
+ParlaMint-ES_2015-07-15-CD150715.u39	2015-07-15	2015	10	inter	no	539	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	1	0
+ParlaMint-ES_2015-07-15-CD150715.u151	2015-07-15	2015	10	defen	no	3417	obe306ca0	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-07-15-CD150715	10	0
+ParlaMint-ES_2015-07-15-CD150715.u155	2015-07-15	2015	10	immig	no	1183	o636e2720	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	21	0
+ParlaMint-ES_2015-07-15-CD150715.u157	2015-07-15	2015	10	immig	no	678	ob199e5a2	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	13	0
+ParlaMint-ES_2015-07-15-CD150715.u161	2015-07-15	2015	10	defen	no	776	od5da0214	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	5	0
+ParlaMint-ES_2015-07-15-CD150715.u163	2015-07-15	2015	10	immig	no	32	od5da0214	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	0	0
+ParlaMint-ES_2015-07-15-CD150715.u165	2015-07-15	2015	10	immig	no	1591	o83fdea4f	IZQ-PLU	Izquierda Plural	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	9	0
+ParlaMint-ES_2015-07-15-CD150715.u167	2015-07-15	2015	10	mixed	no	1025	o2382bbb4	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	8	0
+ParlaMint-ES_2015-07-15-CD150715.u169	2015-07-15	2015	10	defen	no	1077	ob7673773	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	4	0
+ParlaMint-ES_2015-07-15-CD150715.u171	2015-07-15	2015	10	immig	no	612	o11daee82	ERC-RI.cat	Esquerra Republicana de Catalunya - Reagrupament Independentista	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	4	0
+ParlaMint-ES_2015-07-15-CD150715.u173	2015-07-15	2015	10	immig	no	689	o6d4a7665	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-07-15-CD150715	10	0
+ParlaMint-ES_2015-07-15-CD150715.u175	2015-07-15	2015	10	defen	si	1340	o52c93c96	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-15-CD150715	7	0
+ParlaMint-ES_2015-07-16-CD150716.u57	2015-07-16	2015	10	lawcr	no	1569	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-16-CD150716	0	0
+ParlaMint-ES_2015-07-16-CD150716.u65	2015-07-16	2015	10	welfa	no	1121	o3257be5f	IZQ-PLU	Izquierda Plural	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-07-16-CD150716	1	0
+ParlaMint-ES_2015-08-18-CD150818.u32	2015-08-18	2015	10	inter	si	489	o0c6e857d	CC-NC-PNC	Coalición Canaria-Nueva Canaria-Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-08-18-CD150818	2	0
+ParlaMint-ES_2015-08-25-CD150825.u8	2015-08-25	2015	10	macro	no	4116	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-08-25-CD150825	2	0
+ParlaMint-ES_2015-09-14-CD150914.u9	2015-09-14	2015	10	immig	no	1363	oc9a6b26b	UPN	Unión del Pueblo Navarro	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-14-CD150914	3	0
+ParlaMint-ES_2015-09-14-CD150914.u35	2015-09-14	2015	10	immig	no	109	o14eb0d8c	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-09-14-CD150914	2	0
+ParlaMint-ES_2015-09-14-CD150914.u53	2015-09-14	2015	10	macro	no	903	o11daee82	ERC-RI.cat	Esquerra Republicana de Catalunya - Reagrupament Independentista	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-14-CD150914	3	0
+ParlaMint-ES_2015-09-14-CD150914.u89	2015-09-14	2015	10	inter	no	778	o24686cdf	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-14-CD150914	2	0
+ParlaMint-ES_2015-09-15-CD150915.u20	2015-09-15	2015	10	macro	no	4049	o53e4dc47	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2015-09-15-CD150915	2	0
+ParlaMint-ES_2015-09-15-CD150915.u22	2015-09-15	2015	10	macro	no	979	o01c8e28a	GB	Geroa Bai	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-15-CD150915	3	0
+ParlaMint-ES_2015-09-15-CD150915.u32	2015-09-15	2015	10	mixed	no	511	of4ab4df6	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-15-CD150915	3	0
+ParlaMint-ES_2015-09-15-CD150915.u119	2015-09-15	2015	10	defen	no	892	o24686cdf	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-15-CD150915	3	0
+ParlaMint-ES_2015-09-15-CD150915.u157	2015-09-15	2015	10	mixed	no	1101	off2be1ec	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-15-CD150915	5	0
+ParlaMint-ES_2015-09-16-CD150916.u2	2015-09-16	2015	10	educa	si	3125	oee603f50	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-16-CD150916	0	0
+ParlaMint-ES_2015-09-16-CD150916.u21	2015-09-16	2015	10	macro	no	6750	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-09-16-CD150916	17	0
+ParlaMint-ES_2015-09-16-CD150916.u23	2015-09-16	2015	10	immig	no	1398	ob7a05f70	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-09-16-CD150916	8	0
+ParlaMint-ES_2015-09-16-CD150916.u27	2015-09-16	2015	10	immig	no	1625	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-16-CD150916	8	0
+ParlaMint-ES_2015-09-16-CD150916.u29	2015-09-16	2015	10	immig	no	927	o5d3f1e14	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-16-CD150916	0	0
+ParlaMint-ES_2015-09-16-CD150916.u33	2015-09-16	2015	10	immig	no	369	o939665a1	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-16-CD150916	0	0
+ParlaMint-ES_2015-09-16-CD150916.u39	2015-09-16	2015	10	macro	no	1360	o159cea1c	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-16-CD150916	0	0
+ParlaMint-ES_2015-09-16-CD150916.u400	2015-09-16	2015	10	immig	no	8	o5de9b0f4	ICV	Iniciativa per Catalunya Verds	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-16-CD150916	1	0
+ParlaMint-ES_2015-09-29-CD150929.u5	2015-09-29	2015	10	immig	no	589	o56b9dcc1	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	2	0
+ParlaMint-ES_2015-09-29-CD150929.u15	2015-09-29	2015	10	healt	no	1589	odb60078b	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-09-29-CD150929	0	0
+ParlaMint-ES_2015-09-29-CD150929.u56	2015-09-29	2015	10	immig	no	1182	o780667de	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-09-29-CD150929	3	0
+ParlaMint-ES_2015-09-29-CD150929.u58	2015-09-29	2015	10	immig	no	380	o0c6e857d	CC-NC-PNC	Coalición Canaria-Nueva Canaria-Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-09-29-CD150929	4	0
+ParlaMint-ES_2015-09-29-CD150929.u60	2015-09-29	2015	10	immig	no	402	o11daee82	ERC-RI.cat	Esquerra Republicana de Catalunya - Reagrupament Independentista	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	7	0
+ParlaMint-ES_2015-09-29-CD150929.u62	2015-09-29	2015	10	immig	no	400	oce0b1cd4	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	1	0
+ParlaMint-ES_2015-09-29-CD150929.u64	2015-09-29	2015	10	mixed	no	999	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	7	0
+ParlaMint-ES_2015-09-29-CD150929.u66	2015-09-29	2015	10	immig	no	179	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	0	0
+ParlaMint-ES_2015-09-29-CD150929.u72	2015-09-29	2015	10	immig	no	893	o5004d71d	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	8	0
+ParlaMint-ES_2015-09-29-CD150929.u74	2015-09-29	2015	10	immig	no	183	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	1	0
+ParlaMint-ES_2015-09-29-CD150929.u76	2015-09-29	2015	10	immig	no	597	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	5	0
+ParlaMint-ES_2015-09-29-CD150929.u78	2015-09-29	2015	10	immig	no	455	of4ab4df6	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	1	0
+ParlaMint-ES_2015-09-29-CD150929.u80	2015-09-29	2015	10	immig	no	487	of58e698f	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-29-CD150929	2	0
+ParlaMint-ES_2015-09-29-CD150929.u82	2015-09-29	2015	10	immig	no	860	o3b932faa	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2015-09-29-CD150929	4	0
+ParlaMint-ES_2015-09-30-CD150930.u38	2015-09-30	2015	10	immig	no	15	o24686cdf	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-30-CD150930	1	0
+ParlaMint-ES_2015-09-30-CD150930.u40	2015-09-30	2015	10	immig	no	145	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-09-30-CD150930	1	0
+ParlaMint-ES_2015-09-30-CD150930.u42	2015-09-30	2015	10	immig	no	329	o24686cdf	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-30-CD150930	4	0
+ParlaMint-ES_2015-09-30-CD150930.u44	2015-09-30	2015	10	immig	no	337	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-09-30-CD150930	4	0
+ParlaMint-ES_2015-09-30-CD150930.u56	2015-09-30	2015	10	immig	no	182	o3c5a1f23	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-30-CD150930	1	0
+ParlaMint-ES_2015-09-30-CD150930.u58	2015-09-30	2015	10	immig	no	304	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-09-30-CD150930	1	0
+ParlaMint-ES_2015-09-30-CD150930.u60	2015-09-30	2015	10	immig	no	252	o3c5a1f23	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-30-CD150930	2	0
+ParlaMint-ES_2015-09-30-CD150930.u62	2015-09-30	2015	10	immig	no	133	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-09-30-CD150930	0	0
+ParlaMint-ES_2015-09-30-CD150930.u124	2015-09-30	2015	10	immig	no	1987	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-30-CD150930	10	0
+ParlaMint-ES_2015-09-30-CD150930.u128	2015-09-30	2015	10	immig	no	2388	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-09-30-CD150930	21	0
+ParlaMint-ES_2015-09-30-CD150930.u130	2015-09-30	2015	10	mixed	no	1048	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-09-30-CD150930	7	0
+ParlaMint-ES_2015-09-30-CD150930.u132	2015-09-30	2015	10	immig	no	986	of6ed8f16	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2015-09-30-CD150930	6	0
+ParlaMint-ES_2015-10-01-CD151001.u181	2015-10-01	2015	10	defen	no	776	o0d686d11	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-10-01-CD151001	0	0
+ParlaMint-ES_2015-10-01-CD151001.u187	2015-10-01	2015	10	inter	no	307	o5d3f1e14	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-01-CD151001	0	0
+ParlaMint-ES_2015-10-13-CD151013.u104	2015-10-13	2015	10	immig	no	1033	o4ec1a7e5	EUPV	Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-13-CD151013	8	0
+ParlaMint-ES_2015-10-13-CD151013.u106	2015-10-13	2015	10	immig	no	668	of58e698f	CiU	Convergència i Unió	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-13-CD151013	7	0
+ParlaMint-ES_2015-10-13-CD151013.u108	2015-10-13	2015	10	immig	no	720	oce0b1cd4	Amaiur	Amaiur	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-13-CD151013	5	0
+ParlaMint-ES_2015-10-13-CD151013.u110	2015-10-13	2015	10	immig	no	892	o091dc8b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-13-CD151013	4	0
+ParlaMint-ES_2015-10-13-CD151013.u112	2015-10-13	2015	10	immig	no	549	o5004d71d	UPyD	Unión Progreso y Democracia	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-13-CD151013	7	0
+ParlaMint-ES_2015-10-13-CD151013.u114	2015-10-13	2015	10	immig	no	706	o780667de	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2015-10-13-CD151013	1	0
+ParlaMint-ES_2015-10-13-CD151013.u116	2015-10-13	2015	10	immig	no	718	o77870d65	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-13-CD151013	5	0
+ParlaMint-ES_2015-10-21-CD151021.u70	2015-10-21	2015	10	mixed	no	431	o280bdf40	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2015-10-21-CD151021	0	0
+ParlaMint-ES_2016-03-02-CD160302.u14	2016-03-02	2016	11	civil	no	3993	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-03-02-CD160302	1	0
+ParlaMint-ES_2016-03-02-CD160302.u24	2016-03-02	2016	11	civil	no	2580	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-03-02-CD160302	2	0
+ParlaMint-ES_2016-03-15-CD160315.u25	2016-03-15	2016	11	immig	no	940	o48bcaacc	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-03-15-CD160315	1	0
+ParlaMint-ES_2016-03-15-CD160315.u86	2016-03-15	2016	11	civil	no	1122	of5c4ac46	ECP-GeC	En Comú Podem - Guayem el Canvi	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-03-15-CD160315	3	0
+ParlaMint-ES_2016-03-15-CD160315.u104	2016-03-15	2016	11	mixed	no	499	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-03-15-CD160315	5	0
+ParlaMint-ES_2016-04-06-CD160406.u2	2016-04-06	2016	11	inter	si	5850	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	25	0
+ParlaMint-ES_2016-04-06-CD160406.u4	2016-04-06	2016	11	macro	no	3316	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	32	0
+ParlaMint-ES_2016-04-06-CD160406.u6	2016-04-06	2016	11	immig	no	1763	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	10	0
+ParlaMint-ES_2016-04-06-CD160406.u8	2016-04-06	2016	11	immig	no	1049	oe3d33991	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	12	0
+ParlaMint-ES_2016-04-06-CD160406.u10	2016-04-06	2016	11	gover	no	3533	o4fd3f550	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	12	0
+ParlaMint-ES_2016-04-06-CD160406.u17	2016-04-06	2016	11	immig	no	1978	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-04-06-CD160406	24	0
+ParlaMint-ES_2016-04-06-CD160406.u19	2016-04-06	2016	11	mixed	no	2221	o48bcaacc	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	7	0
+ParlaMint-ES_2016-04-06-CD160406.u21	2016-04-06	2016	11	immig	si	2937	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	7	0
+ParlaMint-ES_2016-04-06-CD160406.u23	2016-04-06	2016	11	inter	no	634	o8f9daebe	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	10	0
+ParlaMint-ES_2016-04-06-CD160406.u25	2016-04-06	2016	11	immig	no	710	o8a0c7a20	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	3	0
+ParlaMint-ES_2016-04-06-CD160406.u27	2016-04-06	2016	11	immig	no	502	oc283406f	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-04-06-CD160406	4	0
+ParlaMint-ES_2016-04-06-CD160406.u29	2016-04-06	2016	11	immig	no	506	oa7ee3181	UPN-PP	Unión Pueblo Navarro - Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	5	0
+ParlaMint-ES_2016-04-06-CD160406.u31	2016-04-06	2016	11	immig	si	422	o7af52ecd	PP-Foro	Partido Popular - Foro Asturias	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	2	0
+ParlaMint-ES_2016-04-06-CD160406.u39	2016-04-06	2016	11	immig	si	612	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-04-06-CD160406	5	0
+ParlaMint-ES_2016-04-06-CD160406.u41	2016-04-06	2016	11	lawcr	no	3298	o5f77a6d9	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	3	0
+ParlaMint-ES_2016-04-06-CD160406.u43	2016-04-06	2016	11	inter	si	9831	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	19	0
+ParlaMint-ES_2016-04-06-CD160406.u45	2016-04-06	2016	11	immig	no	1057	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	3	0
+ParlaMint-ES_2016-04-06-CD160406.u47	2016-04-06	2016	11	immig	no	920	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	6	0
+ParlaMint-ES_2016-04-06-CD160406.u51	2016-04-06	2016	11	immig	no	331	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-04-06-CD160406	2	0
+ParlaMint-ES_2016-04-06-CD160406.u55	2016-04-06	2016	11	inter	no	819	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	4	0
+ParlaMint-ES_2016-04-06-CD160406.u59	2016-04-06	2016	11	immig	no	2766	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-06-CD160406	1	0
+ParlaMint-ES_2016-04-13-CD160413.u8	2016-04-13	2016	11	gover	no	1884	ob7673773	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-13-CD160413	3	0
+ParlaMint-ES_2016-04-13-CD160413.u10	2016-04-13	2016	11	immig	no	1368	o2735d0be	DL	Democràcia i Llibertat	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-04-13-CD160413	2	0
+ParlaMint-ES_2016-04-13-CD160413.u16	2016-04-13	2016	11	civil	no	1879	o52a1a208	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-04-13-CD160413	3	0
+ParlaMint-ES_2016-04-13-CD160413.u22	2016-04-13	2016	11	civil	no	1992	o52dc47bd	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-13-CD160413	2	0
+ParlaMint-ES_2016-04-19-CD160419.u137	2016-04-19	2016	11	immig	si	323	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-19-CD160419	1	0
+ParlaMint-ES_2016-04-20-CD160420.u11	2016-04-20	2016	11	immig	no	1549	o5d335c86	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-20-CD160420	2	0
+ParlaMint-ES_2016-04-20-CD160420.u19	2016-04-20	2016	11	civil	no	1133	o11daee82	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-20-CD160420	1	0
+ParlaMint-ES_2016-04-20-CD160420.u21	2016-04-20	2016	11	civil	no	983	o4baaad03	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-20-CD160420	0	0
+ParlaMint-ES_2016-04-20-CD160420.u25	2016-04-20	2016	11	civil	no	1421	o1638cf67	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-04-20-CD160420	0	0
+ParlaMint-ES_2016-08-31-CD160831.u2	2016-08-31	2016	12	mixed	no	5989	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-08-31-CD160831	3	0
+ParlaMint-ES_2016-10-27-CD161027.u2	2016-10-27	2016	12	civil	no	5542	o60b1d5a8	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-10-27-CD161027	2	0
+ParlaMint-ES_2016-10-27-CD161027.u53	2016-10-27	2016	12	civil	no	6343	o4fd3f550	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-10-27-CD161027	3	0
+ParlaMint-ES_2016-11-15-CD161115.u21	2016-11-15	2016	12	immig	no	497	o70528f98	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-11-15-CD161115	0	0
+ParlaMint-ES_2016-11-23-CD161123.u66	2016-11-23	2016	12	immig	no	41	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-11-23-CD161123	0	0
+ParlaMint-ES_2016-11-23-CD161123.u68	2016-11-23	2016	12	immig	no	47	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2016-11-23-CD161123	0	0
+ParlaMint-ES_2016-11-23-CD161123.u190	2016-11-23	2016	12	civil	no	2044	o939665a1	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-11-23-CD161123	1	0
+ParlaMint-ES_2016-11-23-CD161123.u194	2016-11-23	2016	12	civil	no	1881	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2016-11-23-CD161123	2	0
+ParlaMint-ES_2016-11-29-CD161129.u126	2016-11-29	2016	12	civil	no	1167	o939665a1	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-11-29-CD161129	2	0
+ParlaMint-ES_2016-11-30-CD161130.u115	2016-11-30	2016	12	immig	no	111	o8aa39671	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-11-30-CD161130	3	0
+ParlaMint-ES_2016-11-30-CD161130.u117	2016-11-30	2016	12	immig	no	57	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2016-11-30-CD161130	0	0
+ParlaMint-ES_2016-11-30-CD161130.u119	2016-11-30	2016	12	immig	no	223	o8aa39671	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-11-30-CD161130	0	0
+ParlaMint-ES_2016-11-30-CD161130.u121	2016-11-30	2016	12	immig	no	405	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2016-11-30-CD161130	0	0
+ParlaMint-ES_2016-11-30-CD161130.u124	2016-11-30	2016	12	immig	no	48	o4f47b7a5	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-11-30-CD161130	0	0
+ParlaMint-ES_2016-12-14-CD161214.u172	2016-12-14	2016	12	immig	no	1596	o2ba0b980	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-14-CD161214	21	0
+ParlaMint-ES_2016-12-14-CD161214.u174	2016-12-14	2016	12	immig	no	1904	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2016-12-14-CD161214	6	0
+ParlaMint-ES_2016-12-14-CD161214.u178	2016-12-14	2016	12	immig	no	196	o2ba0b980	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-14-CD161214	2	0
+ParlaMint-ES_2016-12-14-CD161214.u182	2016-12-14	2016	12	immig	no	489	o2ba0b980	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-14-CD161214	3	0
+ParlaMint-ES_2016-12-14-CD161214.u184	2016-12-14	2016	12	immig	no	645	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2016-12-14-CD161214	0	0
+ParlaMint-ES_2016-12-15-CD161215.u70	2016-12-15	2016	12	macro	no	2333	oeea7f37b	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2016-12-15-CD161215	0	0
+ParlaMint-ES_2016-12-20-CD161220.u139	2016-12-20	2016	12	immig	no	1037	o2ba0b980	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-20-CD161220	19	0
+ParlaMint-ES_2016-12-20-CD161220.u143	2016-12-20	2016	12	immig	no	423	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-20-CD161220	4	0
+ParlaMint-ES_2016-12-20-CD161220.u145	2016-12-20	2016	12	immig	no	368	of58e698f	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-20-CD161220	7	0
+ParlaMint-ES_2016-12-20-CD161220.u147	2016-12-20	2016	12	immig	no	326	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-12-20-CD161220	1	0
+ParlaMint-ES_2016-12-20-CD161220.u149	2016-12-20	2016	12	immig	no	793	od6134e9c	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-12-20-CD161220	2	0
+ParlaMint-ES_2016-12-20-CD161220.u151	2016-12-20	2016	12	immig	no	386	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-20-CD161220	5	0
+ParlaMint-ES_2016-12-20-CD161220.u153	2016-12-20	2016	12	immig	no	875	o773946c4	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-12-20-CD161220	12	0
+ParlaMint-ES_2016-12-20-CD161220.u155	2016-12-20	2016	12	immig	no	725	oa19ebd8e	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-20-CD161220	11	0
+ParlaMint-ES_2016-12-20-CD161220.u159	2016-12-20	2016	12	immig	no	808	of13225fc	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-20-CD161220	5	0
+ParlaMint-ES_2016-12-20-CD161220.u161	2016-12-20	2016	12	immig	no	31	o2ba0b980	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-20-CD161220	1	0
+ParlaMint-ES_2016-12-21-CD161221.u37	2016-12-21	2016	12	immig	no	42	o93d4c70e	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-12-21-CD161221	1	0
+ParlaMint-ES_2016-12-21-CD161221.u39	2016-12-21	2016	12	immig	no	85	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2016-12-21-CD161221	1	0
+ParlaMint-ES_2016-12-21-CD161221.u41	2016-12-21	2016	12	immig	no	336	o93d4c70e	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2016-12-21-CD161221	2	0
+ParlaMint-ES_2016-12-21-CD161221.u43	2016-12-21	2016	12	immig	no	221	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2016-12-21-CD161221	2	0
+ParlaMint-ES_2016-12-21-CD161221.u46	2016-12-21	2016	12	immig	no	79	o5d335c86	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-21-CD161221	0	0
+ParlaMint-ES_2016-12-21-CD161221.u50	2016-12-21	2016	12	immig	no	356	o5d335c86	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2016-12-21-CD161221	0	0
+ParlaMint-ES_2017-01-31-CD170131.u22	2017-01-31	2017	12	labor	no	1514	obfbb40d8	EC-UP	En Comú Podem - Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-01-31-CD170131	0	0
+ParlaMint-ES_2017-02-01-CD170201.u34	2017-02-01	2017	12	immig	no	102	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2017-02-01-CD170201	0	0
+ParlaMint-ES_2017-02-01-CD170201.u38	2017-02-01	2017	12	immig	no	192	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2017-02-01-CD170201	0	0
+ParlaMint-ES_2017-02-01-CD170201.u188	2017-02-01	2017	12	welfa	no	912	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-02-01-CD170201	3	0
+ParlaMint-ES_2017-02-21-CD170221.u27	2017-02-21	2017	12	immig	no	1369	o11daee82	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-02-21-CD170221	2	0
+ParlaMint-ES_2017-02-21-CD170221.u85	2017-02-21	2017	12	civil	no	1044	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-21-CD170221	3	0
+ParlaMint-ES_2017-02-21-CD170221.u93	2017-02-21	2017	12	civil	no	970	o93d4c70e	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-21-CD170221	3	0
+ParlaMint-ES_2017-02-21-CD170221.u130	2017-02-21	2017	12	trans	no	815	o75784144	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-02-21-CD170221	0	0
+ParlaMint-ES_2017-02-22-CD170222.u28	2017-02-22	2017	12	immig	no	175	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-22-CD170222	2	0
+ParlaMint-ES_2017-02-22-CD170222.u30	2017-02-22	2017	12	immig	no	216	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2017-02-22-CD170222	2	0
+ParlaMint-ES_2017-02-22-CD170222.u32	2017-02-22	2017	12	immig	no	228	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-22-CD170222	1	0
+ParlaMint-ES_2017-02-22-CD170222.u34	2017-02-22	2017	12	immig	no	132	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2017-02-22-CD170222	1	0
+ParlaMint-ES_2017-02-22-CD170222.u108	2017-02-22	2017	12	immig	no	18	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-22-CD170222	2	0
+ParlaMint-ES_2017-02-22-CD170222.u110	2017-02-22	2017	12	immig	no	68	o53e4dc47	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-22-CD170222	0	0
+ParlaMint-ES_2017-02-22-CD170222.u112	2017-02-22	2017	12	immig	no	347	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-22-CD170222	7	0
+ParlaMint-ES_2017-02-22-CD170222.u114	2017-02-22	2017	12	immig	no	285	o53e4dc47	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-02-22-CD170222	1	0
+ParlaMint-ES_2017-03-08-CD170308.u162	2017-03-08	2017	12	techn	no	1685	oee603f50	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-08-CD170308	0	0
+ParlaMint-ES_2017-03-14-CD170314.u78	2017-03-14	2017	12	immig	no	1031	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-14-CD170314	0	0
+ParlaMint-ES_2017-03-14-CD170314.u135	2017-03-14	2017	12	educa	no	848	o34e5b3d2	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-14-CD170314	0	0
+ParlaMint-ES_2017-03-14-CD170314.u137	2017-03-14	2017	12	immig	no	265	o7af52ecd	PP-Foro	Partido Popular - Foro Asturias	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-14-CD170314	0	0
+ParlaMint-ES_2017-03-14-CD170314.u143	2017-03-14	2017	12	techn	no	884	od917bfa4	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-14-CD170314	0	0
+ParlaMint-ES_2017-03-14-CD170314.u145	2017-03-14	2017	12	immig	no	1080	ob805edf0	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-14-CD170314	0	0
+ParlaMint-ES_2017-03-14-CD170314.u151	2017-03-14	2017	12	immig	no	441	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-14-CD170314	2	0
+ParlaMint-ES_2017-03-14-CD170314.u153	2017-03-14	2017	12	immig	no	766	od1ec9677	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-14-CD170314	1	0
+ParlaMint-ES_2017-03-15-CD170315.u2	2017-03-15	2017	12	macro	no	4410	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	1	0
+ParlaMint-ES_2017-03-15-CD170315.u4	2017-03-15	2017	12	inter	no	3606	o60b1d5a8	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	3	0
+ParlaMint-ES_2017-03-15-CD170315.u8	2017-03-15	2017	12	macro	no	995	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	2	0
+ParlaMint-ES_2017-03-15-CD170315.u10	2017-03-15	2017	12	inter	no	694	o6fba3bdd	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	7	0
+ParlaMint-ES_2017-03-15-CD170315.u16	2017-03-15	2017	12	mixed	no	1918	o11daee82	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	4	0
+ParlaMint-ES_2017-03-15-CD170315.u20	2017-03-15	2017	12	macro	no	2685	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	2	0
+ParlaMint-ES_2017-03-15-CD170315.u22	2017-03-15	2017	12	immig	no	1030	o48bcaacc	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	3	0
+ParlaMint-ES_2017-03-15-CD170315.u24	2017-03-15	2017	12	trade	no	751	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	4	0
+ParlaMint-ES_2017-03-15-CD170315.u26	2017-03-15	2017	12	inter	no	685	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	3	0
+ParlaMint-ES_2017-03-15-CD170315.u36	2017-03-15	2017	12	inter	no	2807	o5f77a6d9	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	0	0
+ParlaMint-ES_2017-03-15-CD170315.u38	2017-03-15	2017	12	macro	si	9839	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	3	0
+ParlaMint-ES_2017-03-15-CD170315.u42	2017-03-15	2017	12	immig	no	699	o60b1d5a8	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	2	0
+ParlaMint-ES_2017-03-15-CD170315.u44	2017-03-15	2017	12	inter	no	1045	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	0	0
+ParlaMint-ES_2017-03-15-CD170315.u46	2017-03-15	2017	12	labor	no	1153	o4fd3f550	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	3	0
+ParlaMint-ES_2017-03-15-CD170315.u52	2017-03-15	2017	12	macro	no	2119	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-15-CD170315	1	0
+ParlaMint-ES_2017-03-21-CD170321.u3	2017-03-21	2017	12	civil	no	2360	o939665a1	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-21-CD170321	1	0
+ParlaMint-ES_2017-03-21-CD170321.u25	2017-03-21	2017	12	lawcr	no	967	o8d0603b3	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-21-CD170321	0	0
+ParlaMint-ES_2017-03-22-CD170322.u61	2017-03-22	2017	12	immig	no	52	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-22-CD170322	1	0
+ParlaMint-ES_2017-03-22-CD170322.u63	2017-03-22	2017	12	immig	no	95	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-03-22-CD170322	0	0
+ParlaMint-ES_2017-03-22-CD170322.u65	2017-03-22	2017	12	immig	no	361	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-22-CD170322	3	0
+ParlaMint-ES_2017-03-22-CD170322.u67	2017-03-22	2017	12	immig	no	311	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-03-22-CD170322	1	0
+ParlaMint-ES_2017-03-22-CD170322.u82	2017-03-22	2017	12	immig	no	14	o7ea78fcb	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-22-CD170322	0	0
+ParlaMint-ES_2017-03-22-CD170322.u86	2017-03-22	2017	12	immig	no	43	o53e4dc47	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-22-CD170322	1	0
+ParlaMint-ES_2017-03-22-CD170322.u90	2017-03-22	2017	12	labor	no	353	o53e4dc47	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-22-CD170322	0	0
+ParlaMint-ES_2017-03-29-CD170329.u10	2017-03-29	2017	12	immig	no	287	o93158872	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-29-CD170329	0	0
+ParlaMint-ES_2017-03-29-CD170329.u12	2017-03-29	2017	12	immig	no	39	o8aa39671	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-29-CD170329	0	0
+ParlaMint-ES_2017-03-29-CD170329.u14	2017-03-29	2017	12	immig	no	211	ob522e5b6	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-03-29-CD170329	0	0
+ParlaMint-ES_2017-03-29-CD170329.u16	2017-03-29	2017	12	immig	no	311	o8aa39671	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-29-CD170329	0	0
+ParlaMint-ES_2017-03-30-CD170330.u35	2017-03-30	2017	12	lawcr	no	1508	ob7673773	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-30-CD170330	6	0
+ParlaMint-ES_2017-03-30-CD170330.u39	2017-03-30	2017	12	gover	no	2079	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-03-30-CD170330	1	0
+ParlaMint-ES_2017-03-30-CD170330.u45	2017-03-30	2017	12	labor	no	1530	oae48c2d1	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-03-30-CD170330	2	0
+ParlaMint-ES_2017-05-10-CD170510.u161	2017-05-10	2017	12	immig	no	1004	o10eedfd2	PP	Partido Popular	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2017-05-10-CD170510	0	1
+ParlaMint-ES_2017-05-17-CD170517.u20	2017-05-17	2017	12	immig	no	38	oef7e8471	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-05-17-CD170517	0	0
+ParlaMint-ES_2017-05-17-CD170517.u26	2017-05-17	2017	12	immig	no	269	of15e145b	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-05-17-CD170517	1	0
+ParlaMint-ES_2017-05-17-CD170517.u28	2017-05-17	2017	12	immig	no	187	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-05-17-CD170517	1	0
+ParlaMint-ES_2017-05-17-CD170517.u30	2017-05-17	2017	12	immig	no	150	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2017-05-17-CD170517	0	0
+ParlaMint-ES_2017-05-17-CD170517.u32	2017-05-17	2017	12	immig	no	213	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-05-17-CD170517	2	0
+ParlaMint-ES_2017-05-17-CD170517.u34	2017-05-17	2017	12	immig	no	191	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2017-05-17-CD170517	2	0
+ParlaMint-ES_2017-05-17-CD170517.u204	2017-05-17	2017	12	immig	no	439	o030c9eb7	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-05-17-CD170517	0	0
+ParlaMint-ES_2017-07-12-CD170712.u126	2017-07-12	2017	12	immig	no	30	oadb83b82	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-07-12-CD170712	1	0
+ParlaMint-ES_2017-07-12-CD170712.u128	2017-07-12	2017	12	immig	no	128	o93158872	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-07-12-CD170712	0	0
+ParlaMint-ES_2017-07-12-CD170712.u130	2017-07-12	2017	12	immig	no	358	oadb83b82	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-07-12-CD170712	4	0
+ParlaMint-ES_2017-07-12-CD170712.u132	2017-07-12	2017	12	immig	no	415	o93158872	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-07-12-CD170712	2	0
+ParlaMint-ES_2017-07-12-CD170712.u134	2017-07-12	2017	12	immig	no	112	ob199e5a2	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-07-12-CD170712	2	0
+ParlaMint-ES_2017-07-12-CD170712.u136	2017-07-12	2017	12	immig	no	212	o93158872	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-07-12-CD170712	0	0
+ParlaMint-ES_2017-07-12-CD170712.u138	2017-07-12	2017	12	immig	no	265	ob199e5a2	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-07-12-CD170712	1	0
+ParlaMint-ES_2017-07-12-CD170712.u140	2017-07-12	2017	12	immig	no	238	o93158872	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-07-12-CD170712	2	0
+ParlaMint-ES_2017-09-12-CD170912.u51	2017-09-12	2017	12	mixed	no	822	o991153bb	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-09-12-CD170912	2	0
+ParlaMint-ES_2017-09-20-CD170920.u88	2017-09-20	2017	12	immig	no	268	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-09-20-CD170920	2	0
+ParlaMint-ES_2017-09-20-CD170920.u90	2017-09-20	2017	12	immig	no	138	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-09-20-CD170920	0	0
+ParlaMint-ES_2017-09-20-CD170920.u92	2017-09-20	2017	12	immig	no	204	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-09-20-CD170920	1	0
+ParlaMint-ES_2017-09-20-CD170920.u94	2017-09-20	2017	12	immig	no	301	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-09-20-CD170920	2	0
+ParlaMint-ES_2017-09-27-CD170927.u23	2017-09-27	2017	12	immig	no	154	o9570eb44	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-09-27-CD170927	1	0
+ParlaMint-ES_2017-09-27-CD170927.u25	2017-09-27	2017	12	immig	no	227	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-09-27-CD170927	1	0
+ParlaMint-ES_2017-09-27-CD170927.u27	2017-09-27	2017	12	immig	no	275	o9570eb44	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-09-27-CD170927	2	0
+ParlaMint-ES_2017-09-27-CD170927.u29	2017-09-27	2017	12	immig	no	202	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-09-27-CD170927	2	0
+ParlaMint-ES_2017-09-27-CD170927.u142	2017-09-27	2017	12	immig	no	1701	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-09-27-CD170927	7	0
+ParlaMint-ES_2017-09-27-CD170927.u144	2017-09-27	2017	12	immig	no	1817	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-09-27-CD170927	12	0
+ParlaMint-ES_2017-09-27-CD170927.u146	2017-09-27	2017	12	immig	no	596	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-09-27-CD170927	3	0
+ParlaMint-ES_2017-09-27-CD170927.u148	2017-09-27	2017	12	immig	no	890	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-09-27-CD170927	2	0
+ParlaMint-ES_2017-10-10-CD171010.u97	2017-10-10	2017	12	immig	no	379	o9570eb44	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	3	0
+ParlaMint-ES_2017-10-10-CD171010.u99	2017-10-10	2017	12	immig	no	594	o9570eb44	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	7	0
+ParlaMint-ES_2017-10-10-CD171010.u101	2017-10-10	2017	12	immig	no	219	o9570eb44	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	2	0
+ParlaMint-ES_2017-10-10-CD171010.u103	2017-10-10	2017	12	immig	no	448	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	4	0
+ParlaMint-ES_2017-10-10-CD171010.u105	2017-10-10	2017	12	immig	no	401	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	10	0
+ParlaMint-ES_2017-10-10-CD171010.u107	2017-10-10	2017	12	immig	no	815	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-10-CD171010	5	0
+ParlaMint-ES_2017-10-10-CD171010.u109	2017-10-10	2017	12	immig	no	960	of13225fc	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	1	0
+ParlaMint-ES_2017-10-10-CD171010.u111	2017-10-10	2017	12	immig	no	93	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	0	0
+ParlaMint-ES_2017-10-10-CD171010.u113	2017-10-10	2017	12	immig	no	663	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	5	0
+ParlaMint-ES_2017-10-10-CD171010.u115	2017-10-10	2017	12	immig	no	614	ofc14a480	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-10-CD171010	8	0
+ParlaMint-ES_2017-10-11-CD171011.u27	2017-10-11	2017	12	immig	no	103	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-10-11-CD171011	0	0
+ParlaMint-ES_2017-10-11-CD171011.u29	2017-10-11	2017	12	mixed	no	404	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-11-CD171011	2	0
+ParlaMint-ES_2017-10-11-CD171011.u31	2017-10-11	2017	12	immig	no	358	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-10-11-CD171011	0	0
+ParlaMint-ES_2017-10-11-CD171011.u47	2017-10-11	2017	12	immig	no	270	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-10-11-CD171011	0	0
+ParlaMint-ES_2017-10-11-CD171011.u49	2017-10-11	2017	12	immig	no	346	o3e871a11	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-11-CD171011	1	0
+ParlaMint-ES_2017-10-11-CD171011.u51	2017-10-11	2017	12	immig	no	397	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-10-11-CD171011	0	0
+ParlaMint-ES_2017-10-18-CD171018.u51	2017-10-18	2017	12	immig	no	75	o1450bb06	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-18-CD171018	0	0
+ParlaMint-ES_2017-10-18-CD171018.u53	2017-10-18	2017	12	immig	no	140	o1450bb06	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-18-CD171018	0	0
+ParlaMint-ES_2017-10-18-CD171018.u55	2017-10-18	2017	12	immig	no	111	o1450bb06	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-18-CD171018	0	0
+ParlaMint-ES_2017-10-18-CD171018.u57	2017-10-18	2017	12	immig	no	388	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-10-18-CD171018	2	0
+ParlaMint-ES_2017-10-24-CD171024.u36	2017-10-24	2017	12	immig	no	1519	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-24-CD171024	5	0
+ParlaMint-ES_2017-10-24-CD171024.u40	2017-10-24	2017	12	immig	no	433	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-24-CD171024	2	0
+ParlaMint-ES_2017-10-24-CD171024.u42	2017-10-24	2017	12	immig	no	443	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-24-CD171024	2	0
+ParlaMint-ES_2017-10-24-CD171024.u52	2017-10-24	2017	12	immig	no	910	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-24-CD171024	10	0
+ParlaMint-ES_2017-10-24-CD171024.u54	2017-10-24	2017	12	immig	no	274	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-24-CD171024	3	0
+ParlaMint-ES_2017-10-24-CD171024.u56	2017-10-24	2017	12	immig	no	191	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-10-24-CD171024	0	0
+ParlaMint-ES_2017-10-24-CD171024.u60	2017-10-24	2017	12	immig	no	902	ofc14a480	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-24-CD171024	8	0
+ParlaMint-ES_2017-10-24-CD171024.u62	2017-10-24	2017	12	immig	no	828	o9570eb44	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-24-CD171024	4	0
+ParlaMint-ES_2017-10-24-CD171024.u64	2017-10-24	2017	12	immig	no	797	oe6917795	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2017-10-24-CD171024	3	1
+ParlaMint-ES_2017-11-28-CD171128.u35	2017-11-28	2017	12	civil	no	1019	o0f1cda5e	ECP-GeC	En Comú Podem - Guayem el Canvi	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2017-11-28-CD171128	2	0
+ParlaMint-ES_2017-11-28-CD171128.u37	2017-11-28	2017	12	civil	no	1174	o7962546a	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2017-11-28-CD171128	0	0
+ParlaMint-ES_2017-11-29-CD171129.u42	2017-11-29	2017	12	immig	no	106	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-11-29-CD171129	1	0
+ParlaMint-ES_2017-11-29-CD171129.u44	2017-11-29	2017	12	immig	no	392	o280bdf40	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2017-11-29-CD171129	5	0
+ParlaMint-ES_2017-11-29-CD171129.u46	2017-11-29	2017	12	immig	no	290	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2017-11-29-CD171129	3	0
+ParlaMint-ES_2018-02-06-CD180206.u86	2018-02-06	2018	12	immig	no	603	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-02-06-CD180206	6	0
+ParlaMint-ES_2018-02-21-CD180221.u72	2018-02-21	2018	12	immig	si	257	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2018-02-21-CD180221	1	0
+ParlaMint-ES_2018-03-13-CD180313.u51	2018-03-13	2018	12	mixed	no	1119	o97b2574e	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-03-13-CD180313	0	0
+ParlaMint-ES_2018-03-14-CD180314.u203	2018-03-14	2018	12	educa	no	1977	o10fce207	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-03-14-CD180314	0	0
+ParlaMint-ES_2018-03-15-CD180315.u3	2018-03-15	2018	12	lawcr	no	2047	o7dd4b5c1	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-03-15-CD180315	0	0
+ParlaMint-ES_2018-03-15-CD180315.u5	2018-03-15	2018	12	civil	no	1344	o11daee82	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-03-15-CD180315	0	0
+ParlaMint-ES_2018-03-21-CD180321.u180	2018-03-21	2018	12	inter	no	1081	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2018-03-21-CD180321	0	0
+ParlaMint-ES_2018-03-21-CD180321.u193	2018-03-21	2018	12	inter	no	639	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2018-03-21-CD180321	3	0
+ParlaMint-ES_2018-04-10-CD180410.u59	2018-04-10	2018	12	domes	no	955	od6134e9c	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-04-10-CD180410	0	0
+ParlaMint-ES_2018-04-12-CD180412.u70	2018-04-12	2018	12	civil	no	767	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-04-12-CD180412	0	0
+ParlaMint-ES_2018-04-12-CD180412.u74	2018-04-12	2018	12	civil	no	518	o70528f98	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-04-12-CD180412	0	0
+ParlaMint-ES_2018-04-12-CD180412.u76	2018-04-12	2018	12	inter	no	1019	oe75cf908	PP-PAR	Partido Popular - Partido Aragonés	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-04-12-CD180412	0	0
+ParlaMint-ES_2018-05-09-CD180509.u173	2018-05-09	2018	12	immig	no	2100	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-09-CD180509	11	0
+ParlaMint-ES_2018-05-09-CD180509.u175	2018-05-09	2018	12	civil	si	1913	o10eedfd2	PP	Partido Popular	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2018-05-09-CD180509	8	0
+ParlaMint-ES_2018-05-09-CD180509.u179	2018-05-09	2018	12	immig	si	828	o10eedfd2	PP	Partido Popular	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2018-05-09-CD180509	7	0
+ParlaMint-ES_2018-05-22-CD180522.u200	2018-05-22	2018	12	lawcr	no	2890	o65f60dc8	PP	Partido Popular	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2018-05-22-CD180522	2	0
+ParlaMint-ES_2018-05-22-CD180522.u210	2018-05-22	2018	12	mixed	no	686	o71b60d71	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-22-CD180522	5	0
+ParlaMint-ES_2018-05-22-CD180522.u212	2018-05-22	2018	12	immig	no	436	o71b60d71	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-22-CD180522	2	0
+ParlaMint-ES_2018-05-22-CD180522.u214	2018-05-22	2018	12	lawcr	no	1461	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-22-CD180522	0	0
+ParlaMint-ES_2018-05-23-CD180523.u39	2018-05-23	2018	12	inter	no	1325	o8d9fb51d	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2018-05-23-CD180523	0	0
+ParlaMint-ES_2018-05-23-CD180523.u47	2018-05-23	2018	12	inter	no	1267	o6a0d1fdd	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-23-CD180523	4	0
+ParlaMint-ES_2018-05-29-CD180529.u91	2018-05-29	2018	12	civil	no	1209	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-29-CD180529	4	0
+ParlaMint-ES_2018-05-29-CD180529.u93	2018-05-29	2018	12	immig	no	418	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-29-CD180529	3	0
+ParlaMint-ES_2018-05-29-CD180529.u97	2018-05-29	2018	12	immig	si	434	oc283406f	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-29-CD180529	2	0
+ParlaMint-ES_2018-05-29-CD180529.u99	2018-05-29	2018	12	immig	no	998	ofe688108	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-29-CD180529	5	0
+ParlaMint-ES_2018-05-29-CD180529.u101	2018-05-29	2018	12	mixed	no	945	o0f1cda5e	ECP-GeC	En Comú Podem - Guayem el Canvi	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-29-CD180529	5	0
+ParlaMint-ES_2018-05-29-CD180529.u103	2018-05-29	2018	12	immig	no	794	o3e57ced1	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-29-CD180529	2	0
+ParlaMint-ES_2018-05-29-CD180529.u105	2018-05-29	2018	12	immig	no	687	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-29-CD180529	10	0
+ParlaMint-ES_2018-05-29-CD180529.u107	2018-05-29	2018	12	immig	si	623	o991153bb	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-29-CD180529	3	0
+ParlaMint-ES_2018-05-29-CD180529.u109	2018-05-29	2018	12	immig	no	207	o991153bb	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-29-CD180529	0	0
+ParlaMint-ES_2018-05-30-CD180530.u129	2018-05-30	2018	12	immig	no	295	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-30-CD180530	0	0
+ParlaMint-ES_2018-05-30-CD180530.u191	2018-05-30	2018	12	labor	no	1774	o8fe3ad4b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-30-CD180530	7	1
+ParlaMint-ES_2018-05-30-CD180530.u195	2018-05-30	2018	12	immig	no	1086	o8fe3ad4b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-30-CD180530	4	0
+ParlaMint-ES_2018-05-30-CD180530.u202	2018-05-30	2018	12	immig	no	315	o5d3f1e14	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-30-CD180530	3	0
+ParlaMint-ES_2018-05-30-CD180530.u206	2018-05-30	2018	12	immig	no	356	o5d3f1e14	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-05-30-CD180530	3	0
+ParlaMint-ES_2018-05-30-CD180530.u214	2018-05-30	2018	12	civil	no	1557	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-05-30-CD180530	0	0
+ParlaMint-ES_2018-06-12-CD180612.u103	2018-06-12	2018	12	labor	no	835	o61a9ee42	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-12-CD180612	2	0
+ParlaMint-ES_2018-06-12-CD180612.u115	2018-06-12	2018	12	labor	no	505	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-12-CD180612	2	0
+ParlaMint-ES_2018-06-12-CD180612.u123	2018-06-12	2018	12	immig	no	327	o8304d3b7	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-12-CD180612	0	0
+ParlaMint-ES_2018-06-19-CD180619.u77	2018-06-19	2018	12	immig	no	530	oef7e8471	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	0	0
+ParlaMint-ES_2018-06-19-CD180619.u88	2018-06-19	2018	12	immig	si	236	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	2	0
+ParlaMint-ES_2018-06-19-CD180619.u90	2018-06-19	2018	12	immig	si	1085	oe3d03822	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	1	0
+ParlaMint-ES_2018-06-19-CD180619.u92	2018-06-19	2018	12	immig	no	109	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	1	0
+ParlaMint-ES_2018-06-19-CD180619.u94	2018-06-19	2018	12	immig	no	380	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	0	0
+ParlaMint-ES_2018-06-19-CD180619.u96	2018-06-19	2018	12	immig	no	473	of58e698f	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	2	0
+ParlaMint-ES_2018-06-19-CD180619.u100	2018-06-19	2018	12	immig	no	269	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	5	0
+ParlaMint-ES_2018-06-19-CD180619.u104	2018-06-19	2018	12	immig	no	602	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	10	0
+ParlaMint-ES_2018-06-19-CD180619.u106	2018-06-19	2018	12	immig	no	488	o39ffead5	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	2	0
+ParlaMint-ES_2018-06-19-CD180619.u110	2018-06-19	2018	12	immig	si	441	o39ffead5	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	1	0
+ParlaMint-ES_2018-06-19-CD180619.u112	2018-06-19	2018	12	immig	no	605	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	5	0
+ParlaMint-ES_2018-06-19-CD180619.u114	2018-06-19	2018	12	immig	no	511	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	1	0
+ParlaMint-ES_2018-06-19-CD180619.u118	2018-06-19	2018	12	immig	si	565	o3e871a11	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	10	0
+ParlaMint-ES_2018-06-19-CD180619.u120	2018-06-19	2018	12	immig	no	336	o3e871a11	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	1	0
+ParlaMint-ES_2018-06-19-CD180619.u122	2018-06-19	2018	12	immig	no	108	o3e871a11	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-19-CD180619	0	0
+ParlaMint-ES_2018-06-19-CD180619.u124	2018-06-19	2018	12	immig	no	187	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	0	0
+ParlaMint-ES_2018-06-19-CD180619.u126	2018-06-19	2018	12	immig	no	322	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	5	0
+ParlaMint-ES_2018-06-19-CD180619.u128	2018-06-19	2018	12	immig	no	344	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-19-CD180619	0	0
+ParlaMint-ES_2018-06-20-CD180620.u39	2018-06-20	2018	12	immig	no	180	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-20-CD180620	2	0
+ParlaMint-ES_2018-06-20-CD180620.u43	2018-06-20	2018	12	immig	no	256	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-20-CD180620	1	0
+ParlaMint-ES_2018-06-26-CD180626.u56	2018-06-26	2018	12	labor	si	1368	o7e921510	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-26-CD180626	0	0
+ParlaMint-ES_2018-06-27-CD180627.u2	2018-06-27	2018	12	inter	no	4657	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	3	0
+ParlaMint-ES_2018-06-27-CD180627.u6	2018-06-27	2018	12	immig	no	879	ob199e5a2	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	4	0
+ParlaMint-ES_2018-06-27-CD180627.u10	2018-06-27	2018	12	immig	no	330	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	1	0
+ParlaMint-ES_2018-06-27-CD180627.u12	2018-06-27	2018	12	inter	no	571	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	3	0
+ParlaMint-ES_2018-06-27-CD180627.u14	2018-06-27	2018	12	immig	no	313	oa7ee3181	UPN-PP	Unión Pueblo Navarro - Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	0	0
+ParlaMint-ES_2018-06-27-CD180627.u18	2018-06-27	2018	12	immig	si	332	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-06-27-CD180627	2	0
+ParlaMint-ES_2018-06-27-CD180627.u22	2018-06-27	2018	12	immig	no	1830	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	8	0
+ParlaMint-ES_2018-06-27-CD180627.u26	2018-06-27	2018	12	immig	si	2314	o4fd3f550	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	1	0
+ParlaMint-ES_2018-06-27-CD180627.u28	2018-06-27	2018	12	inter	no	1488	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	8	0
+ParlaMint-ES_2018-06-27-CD180627.u40	2018-06-27	2018	12	mixed	si	1372	o5f77a6d9	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	7	0
+ParlaMint-ES_2018-06-27-CD180627.u44	2018-06-27	2018	12	immig	si	6908	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	18	0
+ParlaMint-ES_2018-06-27-CD180627.u50	2018-06-27	2018	12	immig	no	615	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	0	0
+ParlaMint-ES_2018-06-27-CD180627.u52	2018-06-27	2018	12	immig	no	676	o11daee82	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	5	0
+ParlaMint-ES_2018-06-27-CD180627.u54	2018-06-27	2018	12	mixed	no	1302	o4fd3f550	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	0	0
+ParlaMint-ES_2018-06-27-CD180627.u62	2018-06-27	2018	12	mixed	no	608	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	5	0
+ParlaMint-ES_2018-06-27-CD180627.u66	2018-06-27	2018	12	inter	no	925	o5f77a6d9	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	3	0
+ParlaMint-ES_2018-06-27-CD180627.u68	2018-06-27	2018	12	immig	no	486	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	0	0
+ParlaMint-ES_2018-06-27-CD180627.u72	2018-06-27	2018	12	immig	no	1185	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-06-27-CD180627	0	0
+ParlaMint-ES_2018-07-17-CD180717.u4	2018-07-17	2018	12	immig	no	592	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-07-17-CD180717	2	0
+ParlaMint-ES_2018-07-17-CD180717.u24	2018-07-17	2018	12	immig	no	327	o5f77a6d9	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-07-17-CD180717	0	0
+ParlaMint-ES_2018-07-17-CD180717.u34	2018-07-17	2018	12	immig	no	1357	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-07-17-CD180717	0	0
+ParlaMint-ES_2018-07-17-CD180717.u36	2018-07-17	2018	12	immig	no	741	ob51ec196	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-07-17-CD180717	3	0
+ParlaMint-ES_2018-07-17-CD180717.u48	2018-07-17	2018	12	immig	no	2371	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-07-17-CD180717	2	0
+ParlaMint-ES_2018-07-17-CD180717.u66	2018-07-17	2018	12	macro	no	9818	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-07-17-CD180717	13	1
+ParlaMint-ES_2018-07-17-CD180717.u74	2018-07-17	2018	12	immig	no	1009	o27cde129	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-07-17-CD180717	1	0
+ParlaMint-ES_2018-07-17-CD180717.u84	2018-07-17	2018	12	lawcr	no	2274	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-07-17-CD180717	1	0
+ParlaMint-ES_2018-09-06-CD180906.u39	2018-09-06	2018	12	immig	no	1062	o93d4c70e	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-09-06-CD180906	6	1
+ParlaMint-ES_2018-09-06-CD180906.u41	2018-09-06	2018	12	immig	no	330	o7af52ecd	PP-Foro	Partido Popular - Foro Asturias	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	3	0
+ParlaMint-ES_2018-09-06-CD180906.u43	2018-09-06	2018	12	immig	no	505	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	3	0
+ParlaMint-ES_2018-09-06-CD180906.u45	2018-09-06	2018	12	immig	no	231	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	1	0
+ParlaMint-ES_2018-09-06-CD180906.u47	2018-09-06	2018	12	immig	no	230	o2b750401	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	0	0
+ParlaMint-ES_2018-09-06-CD180906.u49	2018-09-06	2018	12	immig	no	871	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	9	0
+ParlaMint-ES_2018-09-06-CD180906.u51	2018-09-06	2018	12	immig	no	474	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-06-CD180906	11	0
+ParlaMint-ES_2018-09-06-CD180906.u53	2018-09-06	2018	12	immig	no	1221	o39ffead5	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-06-CD180906	3	0
+ParlaMint-ES_2018-09-06-CD180906.u55	2018-09-06	2018	12	immig	no	1245	o71b60d71	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	12	0
+ParlaMint-ES_2018-09-06-CD180906.u57	2018-09-06	2018	12	labor	no	1231	oe08febb5	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-06-CD180906	5	0
+ParlaMint-ES_2018-09-06-CD180906.u61	2018-09-06	2018	12	immig	no	303	ob8637467	PP-Foro	Partido Popular - Foro Asturias	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-06-CD180906	5	0
+ParlaMint-ES_2018-09-06-CD180906.u68	2018-09-06	2018	12	healt	no	1420	o044f1f3f	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-09-06-CD180906	2	0
+ParlaMint-ES_2018-09-06-CD180906.u88	2018-09-06	2018	12	immig	no	469	o07e1f12b	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	3	0
+ParlaMint-ES_2018-09-06-CD180906.u90	2018-09-06	2018	12	healt	no	717	o07e1f12b	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-06-CD180906	3	0
+ParlaMint-ES_2018-09-12-CD180912.u108	2018-09-12	2018	12	immig	no	84	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-12-CD180912	0	0
+ParlaMint-ES_2018-09-12-CD180912.u110	2018-09-12	2018	12	immig	no	235	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-09-12-CD180912	1	0
+ParlaMint-ES_2018-09-12-CD180912.u112	2018-09-12	2018	12	immig	no	418	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-09-12-CD180912	2	0
+ParlaMint-ES_2018-09-12-CD180912.u114	2018-09-12	2018	12	immig	no	164	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-09-12-CD180912	1	0
+ParlaMint-ES_2018-09-19-CD180919.u29	2018-09-19	2018	12	immig	no	15	o10eedfd2	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-19-CD180919	0	0
+ParlaMint-ES_2018-09-19-CD180919.u33	2018-09-19	2018	12	immig	no	329	o10eedfd2	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-19-CD180919	0	0
+ParlaMint-ES_2018-09-19-CD180919.u35	2018-09-19	2018	12	immig	no	373	o4ef90f3e	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-09-19-CD180919	3	0
+ParlaMint-ES_2018-09-20-CD180920.u4	2018-09-20	2018	12	immig	no	1016	o89c4f335	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-09-20-CD180920	0	0
+ParlaMint-ES_2018-09-20-CD180920.u12	2018-09-20	2018	12	immig	no	293	of6aefd3e	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-20-CD180920	0	0
+ParlaMint-ES_2018-09-20-CD180920.u16	2018-09-20	2018	12	labor	no	1148	od1ec9677	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-09-20-CD180920	0	0
+ParlaMint-ES_2018-10-10-CD181010.u53	2018-10-10	2018	12	immig	no	375	o4d4eabce	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-10-10-CD181010	3	0
+ParlaMint-ES_2018-10-17-CD181017.u73	2018-10-17	2018	12	immig	no	440	o39ffead5	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-10-17-CD181017	0	0
+ParlaMint-ES_2018-10-17-CD181017.u119	2018-10-17	2018	12	immig	no	133	ob04c4cce	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-10-17-CD181017	0	0
+ParlaMint-ES_2018-10-17-CD181017.u121	2018-10-17	2018	12	immig	no	13	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-17-CD181017	0	0
+ParlaMint-ES_2018-10-17-CD181017.u123	2018-10-17	2018	12	immig	no	164	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-10-17-CD181017	0	0
+ParlaMint-ES_2018-10-17-CD181017.u125	2018-10-17	2018	12	immig	no	428	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-17-CD181017	3	0
+ParlaMint-ES_2018-10-17-CD181017.u127	2018-10-17	2018	12	immig	no	50	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-10-17-CD181017	0	0
+ParlaMint-ES_2018-10-17-CD181017.u131	2018-10-17	2018	12	immig	no	56	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-10-17-CD181017	0	0
+ParlaMint-ES_2018-10-17-CD181017.u133	2018-10-17	2018	12	immig	no	84	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-10-17-CD181017	0	0
+ParlaMint-ES_2018-10-24-CD181024.u2	2018-10-24	2018	12	inter	no	6683	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	0	0
+ParlaMint-ES_2018-10-24-CD181024.u6	2018-10-24	2018	12	inter	no	3489	ob36a42d4	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	1	0
+ParlaMint-ES_2018-10-24-CD181024.u12	2018-10-24	2018	12	inter	no	1569	o8df7892b	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	0	0
+ParlaMint-ES_2018-10-24-CD181024.u18	2018-10-24	2018	12	inter	no	468	oc0f95ff2	EC-UP	En Comú Podem - Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	0	0
+ParlaMint-ES_2018-10-24-CD181024.u20	2018-10-24	2018	12	inter	no	3949	o4fd3f550	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	0	0
+ParlaMint-ES_2018-10-24-CD181024.u28	2018-10-24	2018	12	immig	no	677	o11daee82	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	2	0
+ParlaMint-ES_2018-10-24-CD181024.u30	2018-10-24	2018	12	inter	no	2531	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	3	0
+ParlaMint-ES_2018-10-24-CD181024.u34	2018-10-24	2018	12	inter	no	1348	ob199e5a2	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	1	0
+ParlaMint-ES_2018-10-24-CD181024.u46	2018-10-24	2018	12	immig	si	396	oafa4d6da	NC-CCa-PNC	Nueva Canarias - Coalición Canaria - Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	0	0
+ParlaMint-ES_2018-10-24-CD181024.u48	2018-10-24	2018	12	inter	no	2568	oadb83b82	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-10-24-CD181024	1	0
+ParlaMint-ES_2018-10-24-CD181024.u54	2018-10-24	2018	12	inter	no	5833	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	5	0
+ParlaMint-ES_2018-10-24-CD181024.u56	2018-10-24	2018	12	immig	si	748	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	0	0
+ParlaMint-ES_2018-10-24-CD181024.u68	2018-10-24	2018	12	civil	no	797	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	2	0
+ParlaMint-ES_2018-10-24-CD181024.u80	2018-10-24	2018	12	inter	no	1394	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	1	0
+ParlaMint-ES_2018-10-24-CD181024.u91	2018-10-24	2018	12	immig	no	268	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	1	0
+ParlaMint-ES_2018-10-24-CD181024.u294	2018-10-24	2018	12	immig	no	1167	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	2	0
+ParlaMint-ES_2018-10-24-CD181024.u300	2018-10-24	2018	12	immig	no	2145	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-10-24-CD181024	8	0
+ParlaMint-ES_2018-10-24-CD181024.u304	2018-10-24	2018	12	immig	no	1322	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	15	0
+ParlaMint-ES_2018-10-24-CD181024.u306	2018-10-24	2018	12	immig	no	53	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-24-CD181024	0	0
+ParlaMint-ES_2018-10-24-CD181024.u308	2018-10-24	2018	12	immig	no	875	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-10-24-CD181024	4	0
+ParlaMint-ES_2018-10-30-CD181030.u79	2018-10-30	2018	12	immig	no	725	oa19ebd8e	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-30-CD181030	2	0
+ParlaMint-ES_2018-10-30-CD181030.u136	2018-10-30	2018	12	immig	no	1071	oab7755c7	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-30-CD181030	8	0
+ParlaMint-ES_2018-10-30-CD181030.u138	2018-10-30	2018	12	immig	no	459	of58e698f	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-30-CD181030	2	0
+ParlaMint-ES_2018-10-30-CD181030.u142	2018-10-30	2018	12	immig	no	754	o99cad488	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-10-30-CD181030	3	0
+ParlaMint-ES_2018-10-30-CD181030.u144	2018-10-30	2018	12	immig	no	821	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-30-CD181030	4	0
+ParlaMint-ES_2018-10-30-CD181030.u146	2018-10-30	2018	12	immig	no	782	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-10-30-CD181030	3	0
+ParlaMint-ES_2018-10-30-CD181030.u148	2018-10-30	2018	12	immig	no	959	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-30-CD181030	4	0
+ParlaMint-ES_2018-10-30-CD181030.u150	2018-10-30	2018	12	immig	no	1050	o71b60d71	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-10-30-CD181030	4	0
+ParlaMint-ES_2018-11-15-CD181115.u4	2018-11-15	2018	12	healt	no	1894	o17323ec6	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-11-15-CD181115	0	0
+ParlaMint-ES_2018-11-15-CD181115.u10	2018-11-15	2018	12	immig	no	172	o5469f93e	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-11-15-CD181115	1	0
+ParlaMint-ES_2018-11-15-CD181115.u18	2018-11-15	2018	12	immig	no	824	o07e1f12b	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-11-15-CD181115	1	0
+ParlaMint-ES_2018-11-15-CD181115.u43	2018-11-15	2018	12	immig	no	1102	o0bd296fd	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-11-15-CD181115	2	0
+ParlaMint-ES_2018-11-15-CD181115.u47	2018-11-15	2018	12	immig	no	1360	ob34c6623	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-11-15-CD181115	2	0
+ParlaMint-ES_2018-11-20-CD181120.u18	2018-11-20	2018	12	mixed	no	1235	o9af4b2ec	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-11-20-CD181120	0	0
+ParlaMint-ES_2018-12-12-CD181212.u6	2018-12-12	2018	12	inter	no	7088	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-12-CD181212	3	0
+ParlaMint-ES_2018-12-12-CD181212.u50	2018-12-12	2018	12	immig	no	275	oadb83b82	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u66	2018-12-12	2018	12	macro	no	1767	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u74	2018-12-12	2018	12	lawcr	no	1378	ob36a42d4	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-12-CD181212	3	0
+ParlaMint-ES_2018-12-12-CD181212.u190	2018-12-12	2018	12	immig	no	31	o5f4e625d	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u192	2018-12-12	2018	12	immig	no	204	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-12-CD181212	1	0
+ParlaMint-ES_2018-12-12-CD181212.u194	2018-12-12	2018	12	immig	no	265	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u196	2018-12-12	2018	12	immig	no	225	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-12-CD181212	3	0
+ParlaMint-ES_2018-12-12-CD181212.u198	2018-12-12	2018	12	immig	no	123	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u201	2018-12-12	2018	12	immig	no	30	oc11e4251	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u203	2018-12-12	2018	12	immig	no	339	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u205	2018-12-12	2018	12	immig	no	333	oc11e4251	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-12-CD181212	0	0
+ParlaMint-ES_2018-12-12-CD181212.u278	2018-12-12	2018	12	immig	no	1977	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-12-CD181212	20	0
+ParlaMint-ES_2018-12-12-CD181212.u280	2018-12-12	2018	12	immig	no	2101	od0af2a88	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-12-12-CD181212	20	0
+ParlaMint-ES_2018-12-12-CD181212.u282	2018-12-12	2018	12	immig	no	966	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-12-CD181212	3	0
+ParlaMint-ES_2018-12-12-CD181212.u284	2018-12-12	2018	12	immig	no	794	od0af2a88	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-12-12-CD181212	3	0
+ParlaMint-ES_2018-12-18-CD181218.u34	2018-12-18	2018	12	lawcr	no	1356	o1638cf67	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-18-CD181218	0	0
+ParlaMint-ES_2018-12-19-CD181219.u78	2018-12-19	2018	12	immig	no	327	o69fb65db	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-19-CD181219	0	0
+ParlaMint-ES_2018-12-19-CD181219.u80	2018-12-19	2018	12	immig	no	317	o7cb6b310	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2018-12-19-CD181219	1	0
+ParlaMint-ES_2018-12-19-CD181219.u203	2018-12-19	2018	12	educa	no	1819	od25193a1	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	F	ParlaMint-ES_2018-12-19-CD181219	10	0
+ParlaMint-ES_2018-12-19-CD181219.u244	2018-12-19	2018	12	immig	no	796	o6cc5f5a6	ERC-CATSÍ	Esquerra Republicana de Catalunya - Catalunya Sí	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-19-CD181219	6	0
+ParlaMint-ES_2018-12-19-CD181219.u246	2018-12-19	2018	12	immig	no	959	ofc14a480	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-19-CD181219	12	0
+ParlaMint-ES_2018-12-19-CD181219.u248	2018-12-19	2018	12	immig	no	922	o71b60d71	ECP	En Comú Podem	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-19-CD181219	12	0
+ParlaMint-ES_2018-12-19-CD181219.u250	2018-12-19	2018	12	immig	no	819	o99cad488	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-19-CD181219	4	0
+ParlaMint-ES_2018-12-19-CD181219.u252	2018-12-19	2018	12	immig	no	364	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-19-CD181219	1	0
+ParlaMint-ES_2018-12-19-CD181219.u254	2018-12-19	2018	12	immig	no	466	o92824343	C-P-EUPV	Compromís - Podemos - Esquerra Unida del País Valencià	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-19-CD181219	5	0
+ParlaMint-ES_2018-12-19-CD181219.u256	2018-12-19	2018	12	immig	no	285	of58e698f	CDC	Convergècia Democràtica de Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-19-CD181219	1	0
+ParlaMint-ES_2018-12-19-CD181219.u258	2018-12-19	2018	12	immig	no	937	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2018-12-19-CD181219	0	0
+ParlaMint-ES_2018-12-19-CD181219.u260	2018-12-19	2018	12	immig	si	839	o3e871a11	PP	Partido Popular	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2018-12-19-CD181219	4	0
+ParlaMint-ES_2019-02-12-CD190212.u174	2019-02-12	2019	12	civil	no	1296	oc283406f	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2019-02-12-CD190212	2	0
+ParlaMint-ES_2019-02-19-CD190219.u60	2019-02-19	2019	12	immig	no	45	o39ffead5	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2019-02-19-CD190219	0	0
+ParlaMint-ES_2019-02-19-CD190219.u66	2019-02-19	2019	12	inter	no	1053	o5d335c86	UP	Unidas Podemos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-02-19-CD190219	1	0
+ParlaMint-ES_2019-02-19-CD190219.u154	2019-02-19	2019	12	educa	no	527	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-02-19-CD190219	3	0
+ParlaMint-ES_2019-02-26-CD190226.u7	2019-02-26	2019	12	civil	no	1702	o1638cf67	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-02-26-CD190226	0	0
+ParlaMint-ES_2019-02-26-CD190226.u17	2019-02-26	2019	12	civil	no	970	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-02-26-CD190226	0	0
+ParlaMint-ES_2019-02-27-CD190227.u3	2019-02-27	2019	12	gover	no	7459	ob58544f3	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-02-27-CD190227	1	0
+ParlaMint-ES_2019-02-27-CD190227.u233	2019-02-27	2019	12	immig	no	302	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2019-02-27-CD190227	0	0
+ParlaMint-ES_2019-02-27-CD190227.u337	2019-02-27	2019	12	immig	no	1991	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2019-02-27-CD190227	8	0
+ParlaMint-ES_2019-02-27-CD190227.u339	2019-02-27	2019	12	immig	no	95	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2019-02-27-CD190227	0	0
+ParlaMint-ES_2019-02-27-CD190227.u341	2019-02-27	2019	12	immig	si	1896	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2019-02-27-CD190227	9	0
+ParlaMint-ES_2019-02-27-CD190227.u343	2019-02-27	2019	12	immig	no	1112	odadaf21f	PP	Partido Popular	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2019-02-27-CD190227	0	0
+ParlaMint-ES_2019-02-27-CD190227.u345	2019-02-27	2019	12	immig	no	954	o0a033816	PSOE	Partido Socialista Obrero Español	Opposition	Diputado/a	Minister	M	ParlaMint-ES_2019-02-27-CD190227	4	0
+ParlaMint-ES_2019-07-22-CD190722.u13	2019-07-22	2019	13	civil	no	16391	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2019-07-22-CD190722	0	0
+ParlaMint-ES_2019-07-22-CD190722.u58	2019-07-22	2019	13	mixed	no	5168	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-07-22-CD190722	5	0
+ParlaMint-ES_2019-07-22-CD190722.u60	2019-07-22	2019	13	civil	no	1214	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2019-07-22-CD190722	2	0
+ParlaMint-ES_2019-09-11-CD190911.u2	2019-09-11	2019	13	mixed	si	10746	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-11-CD190911	0	1
+ParlaMint-ES_2019-09-11-CD190911.u4	2019-09-11	2019	13	inter	no	1920	ob36a42d4	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-11-CD190911	1	1
+ParlaMint-ES_2019-09-11-CD190911.u20	2019-09-11	2019	13	inter	no	1160	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-11-CD190911	1	0
+ParlaMint-ES_2019-09-11-CD190911.u24	2019-09-11	2019	13	macro	no	1776	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-11-CD190911	0	1
+ParlaMint-ES_2019-09-11-CD190911.u46	2019-09-11	2019	13	gover	no	1283	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-11-CD190911	0	0
+ParlaMint-ES_2019-09-11-CD190911.u188	2019-09-11	2019	13	immig	no	69	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-11-CD190911	0	0
+ParlaMint-ES_2019-09-11-CD190911.u192	2019-09-11	2019	13	immig	no	368	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-11-CD190911	6	0
+ParlaMint-ES_2019-09-11-CD190911.u194	2019-09-11	2019	13	immig	no	381	od0af2a88	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2019-09-11-CD190911	4	0
+ParlaMint-ES_2019-09-18-CD190918.u84	2019-09-18	2019	13	immig	no	15	o3e57ced1	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-18-CD190918	0	0
+ParlaMint-ES_2019-09-18-CD190918.u86	2019-09-18	2019	13	immig	no	77	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2019-09-18-CD190918	0	0
+ParlaMint-ES_2019-09-18-CD190918.u88	2019-09-18	2019	13	immig	si	359	o3e57ced1	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2019-09-18-CD190918	3	0
+ParlaMint-ES_2019-09-18-CD190918.u90	2019-09-18	2019	13	immig	no	270	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2019-09-18-CD190918	0	0
+ParlaMint-ES_2020-01-04-CD200104.u15	2020-01-04	2020	14	inter	no	5634	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-01-04-CD200104	0	0
+ParlaMint-ES_2020-01-04-CD200104.u58	2020-01-04	2020	14	civil	no	1499	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-01-04-CD200104	3	0
+ParlaMint-ES_2020-01-04-CD200104.u64	2020-01-04	2020	14	immig	no	1382	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-01-04-CD200104	3	0
+ParlaMint-ES_2020-01-04-CD200104.u101	2020-01-04	2020	14	mixed	no	823	o3bbd79d3	TE	¡Teruel Existe!	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-01-04-CD200104	0	0
+ParlaMint-ES_2020-01-05-CD200105.u16	2020-01-05	2020	14	immig	no	2489	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-01-05-CD200105	0	0
+ParlaMint-ES_2020-01-05-CD200105.u46	2020-01-05	2020	14	civil	no	2114	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-01-05-CD200105	0	0
+ParlaMint-ES_2020-01-07-CD200107.u20	2020-01-07	2020	14	lawcr	no	852	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-01-07-CD200107	1	0
+ParlaMint-ES_2020-02-04-CD200204.u22	2020-02-04	2020	14	labor	no	1196	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2020-02-04-CD200204	0	0
+ParlaMint-ES_2020-02-04-CD200204.u50	2020-02-04	2020	14	labor	no	1178	oc9f1f328	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-02-04-CD200204	3	0
+ParlaMint-ES_2020-02-18-CD200218.u162	2020-02-18	2020	14	immig	si	746	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-02-18-CD200218	0	0
+ParlaMint-ES_2020-02-18-CD200218.u196	2020-02-18	2020	14	immig	no	171	o1b8b0b2e	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-02-18-CD200218	0	0
+ParlaMint-ES_2020-02-19-CD200219.u123	2020-02-19	2020	14	immig	no	39	o6fd45d10	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-02-19-CD200219	1	0
+ParlaMint-ES_2020-02-19-CD200219.u125	2020-02-19	2020	14	immig	no	76	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2020-02-19-CD200219	0	0
+ParlaMint-ES_2020-02-19-CD200219.u127	2020-02-19	2020	14	immig	no	354	o6fd45d10	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-02-19-CD200219	4	0
+ParlaMint-ES_2020-02-19-CD200219.u129	2020-02-19	2020	14	immig	si	241	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2020-02-19-CD200219	4	0
+ParlaMint-ES_2020-02-25-CD200225.u129	2020-02-25	2020	14	immig	no	276	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-02-25-CD200225	0	0
+ParlaMint-ES_2020-02-26-CD200226.u89	2020-02-26	2020	14	immig	no	26	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-02-26-CD200226	0	0
+ParlaMint-ES_2020-02-26-CD200226.u93	2020-02-26	2020	14	immig	no	297	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-02-26-CD200226	2	0
+ParlaMint-ES_2020-02-26-CD200226.u95	2020-02-26	2020	14	immig	no	190	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2020-02-26-CD200226	0	0
+ParlaMint-ES_2020-04-22-CD200422.u14	2020-04-22	2020	14	healt	no	2196	oa1c0f4d7	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-04-22-CD200422	1	0
+ParlaMint-ES_2020-04-22-CD200422.u38	2020-04-22	2020	14	mixed	no	2242	o9fa9e21d	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-04-22-CD200422	3	0
+ParlaMint-ES_2020-04-22-CD200422.u271	2020-04-22	2020	14	immig	no	287	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-04-22-CD200422	4	0
+ParlaMint-ES_2020-04-22-CD200422.u277	2020-04-22	2020	14	argic	no	684	oc1a00038	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-04-22-CD200422	4	0
+ParlaMint-ES_2020-06-10-CD200610.u178	2020-06-10	2020	14	argic	no	1897	oad932e08	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2020-06-10-CD200610	0	0
+ParlaMint-ES_2020-06-10-CD200610.u182	2020-06-10	2020	14	mixed	no	602	of6aefd3e	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-06-10-CD200610	0	0
+ParlaMint-ES_2020-06-10-CD200610.u202	2020-06-10	2020	14	healt	no	1230	o3233b45f	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-06-10-CD200610	3	0
+ParlaMint-ES_2020-06-10-CD200610.u241	2020-06-10	2020	14	welfa	no	1405	of86f3cb5	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-06-10-CD200610	4	0
+ParlaMint-ES_2020-06-16-CD200616.u142	2020-06-16	2020	14	macro	si	894	o3be6f5c5	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-06-16-CD200616	0	0
+ParlaMint-ES_2020-06-25-CD200625.u8	2020-06-25	2020	14	immig	no	494	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-06-25-CD200625	1	0
+ParlaMint-ES_2020-06-25-CD200625.u10	2020-06-25	2020	14	civil	no	686	ob7673773	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-06-25-CD200625	1	0
+ParlaMint-ES_2020-06-25-CD200625.u18	2020-06-25	2020	14	civil	no	1063	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-06-25-CD200625	8	0
+ParlaMint-ES_2020-06-25-CD200625.u20	2020-06-25	2020	14	immig	no	94	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-06-25-CD200625	0	0
+ParlaMint-ES_2020-06-25-CD200625.u28	2020-06-25	2020	14	immig	no	810	occ4f3520	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-06-25-CD200625	1	0
+ParlaMint-ES_2020-07-29-CD200729.u22	2020-07-29	2020	14	mixed	si	2662	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-07-29-CD200729	2	0
+ParlaMint-ES_2020-09-09-CD200909.u135	2020-09-09	2020	14	civil	no	403	o3233b45f	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-09-CD200909	1	0
+ParlaMint-ES_2020-09-15-CD200915.u88	2020-09-15	2020	14	mixed	no	999	od8fbd9f0	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-15-CD200915	0	0
+ParlaMint-ES_2020-09-16-CD200916.u149	2020-09-16	2020	14	lawcr	no	1233	o57e56b0d	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-16-CD200916	0	0
+ParlaMint-ES_2020-09-22-CD200922.u65	2020-09-22	2020	14	immig	no	806	oef7e8471	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-22-CD200922	9	0
+ParlaMint-ES_2020-09-22-CD200922.u67	2020-09-22	2020	14	immig	no	814	o3accd8f3	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	9	0
+ParlaMint-ES_2020-09-22-CD200922.u69	2020-09-22	2020	14	immig	no	59	o3accd8f3	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	0	0
+ParlaMint-ES_2020-09-22-CD200922.u71	2020-09-22	2020	14	immig	no	879	o320ab4d5	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-22-CD200922	2	0
+ParlaMint-ES_2020-09-22-CD200922.u73	2020-09-22	2020	14	immig	no	228	o36b31aca	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-22-CD200922	3	0
+ParlaMint-ES_2020-09-22-CD200922.u79	2020-09-22	2020	14	immig	no	537	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	1	0
+ParlaMint-ES_2020-09-22-CD200922.u81	2020-09-22	2020	14	immig	no	870	oc11e4251	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	7	0
+ParlaMint-ES_2020-09-22-CD200922.u85	2020-09-22	2020	14	immig	si	939	o6fd45d10	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	16	0
+ParlaMint-ES_2020-09-22-CD200922.u87	2020-09-22	2020	14	immig	no	92	o6fd45d10	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	1	0
+ParlaMint-ES_2020-09-22-CD200922.u89	2020-09-22	2020	14	civil	no	768	o22b71dae	PsdeG-PSOE	Partido dos Socialistas de Galicia - Partido Socialista Obrero Español	-	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	1	0
+ParlaMint-ES_2020-09-22-CD200922.u91	2020-09-22	2020	14	immig	no	755	oa7337784	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-22-CD200922	4	0
+ParlaMint-ES_2020-09-22-CD200922.u95	2020-09-22	2020	14	immig	no	818	o445dc654	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-22-CD200922	5	0
+ParlaMint-ES_2020-09-23-CD200923.u112	2020-09-23	2020	14	immig	si	129	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-23-CD200923	1	0
+ParlaMint-ES_2020-09-23-CD200923.u114	2020-09-23	2020	14	immig	si	368	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2020-09-23-CD200923	0	0
+ParlaMint-ES_2020-09-23-CD200923.u116	2020-09-23	2020	14	immig	si	310	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-23-CD200923	4	0
+ParlaMint-ES_2020-09-23-CD200923.u156	2020-09-23	2020	14	housi	no	1238	o5a2457f3	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-23-CD200923	3	0
+ParlaMint-ES_2020-09-23-CD200923.u166	2020-09-23	2020	14	lawcr	no	730	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-23-CD200923	2	0
+ParlaMint-ES_2020-09-29-CD200929.u7	2020-09-29	2020	14	immig	no	387	o7af52ecd	PP-Foro	Partido Popular - Foro Asturias	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-29-CD200929	0	0
+ParlaMint-ES_2020-09-29-CD200929.u80	2020-09-29	2020	14	civil	no	1101	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-09-29-CD200929	3	0
+ParlaMint-ES_2020-09-30-CD200930.u154	2020-09-30	2020	14	immig	si	393	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-30-CD200930	4	0
+ParlaMint-ES_2020-09-30-CD200930.u229	2020-09-30	2020	14	macro	si	723	o9ec4f661	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-09-30-CD200930	1	0
+ParlaMint-ES_2020-10-14-CD201014.u224	2020-10-14	2020	14	civil	no	635	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-14-CD201014	1	0
+ParlaMint-ES_2020-10-14-CD201014.u290	2020-10-14	2020	14	mixed	si	821	o4ecb2a4f	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-14-CD201014	0	0
+ParlaMint-ES_2020-10-15-CD201015.u11	2020-10-15	2020	14	healt	no	1539	o3b994e2d	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-15-CD201015	1	0
+ParlaMint-ES_2020-10-15-CD201015.u121	2020-10-15	2020	14	mixed	no	1091	o92e5492c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-15-CD201015	0	0
+ParlaMint-ES_2020-10-21-CD201021.u2	2020-10-21	2020	14	gover	si	9473	o57e56b0d	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-21-CD201021	8	0
+ParlaMint-ES_2020-10-21-CD201021.u4	2020-10-21	2020	14	mixed	no	17004	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-21-CD201021	10	0
+ParlaMint-ES_2020-10-21-CD201021.u12	2020-10-21	2020	14	civil	no	3950	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-21-CD201021	1	0
+ParlaMint-ES_2020-10-21-CD201021.u18	2020-10-21	2020	14	lawcr	si	6468	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-21-CD201021	2	0
+ParlaMint-ES_2020-10-21-CD201021.u35	2020-10-21	2020	14	civil	no	1431	oa7337784	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-21-CD201021	0	0
+ParlaMint-ES_2020-10-21-CD201021.u39	2020-10-21	2020	14	gover	si	1432	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-21-CD201021	2	0
+ParlaMint-ES_2020-10-21-CD201021.u53	2020-10-21	2020	14	immig	si	287	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-21-CD201021	0	0
+ParlaMint-ES_2020-10-21-CD201021.u69	2020-10-21	2020	14	civil	no	1026	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-21-CD201021	2	0
+ParlaMint-ES_2020-10-27-CD201027.u107	2020-10-27	2020	14	civil	no	1140	o89157e01	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-27-CD201027	3	0
+ParlaMint-ES_2020-10-27-CD201027.u109	2020-10-27	2020	14	immig	si	745	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-27-CD201027	4	0
+ParlaMint-ES_2020-10-27-CD201027.u111	2020-10-27	2020	14	mixed	no	711	o234edcda	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-27-CD201027	4	0
+ParlaMint-ES_2020-10-27-CD201027.u115	2020-10-27	2020	14	immig	no	263	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-27-CD201027	2	0
+ParlaMint-ES_2020-10-27-CD201027.u117	2020-10-27	2020	14	immig	no	663	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-27-CD201027	7	0
+ParlaMint-ES_2020-10-27-CD201027.u119	2020-10-27	2020	14	civil	no	735	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-27-CD201027	4	0
+ParlaMint-ES_2020-10-27-CD201027.u121	2020-10-27	2020	14	immig	no	652	o3accd8f3	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-27-CD201027	2	0
+ParlaMint-ES_2020-10-27-CD201027.u123	2020-10-27	2020	14	immig	no	580	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-27-CD201027	5	0
+ParlaMint-ES_2020-10-27-CD201027.u125	2020-10-27	2020	14	immig	no	746	o0f1cda5e	ECP-GeC	En Comú Podem - Guayem el Canvi	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-27-CD201027	3	0
+ParlaMint-ES_2020-10-27-CD201027.u127	2020-10-27	2020	14	immig	si	756	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-27-CD201027	9	0
+ParlaMint-ES_2020-10-27-CD201027.u131	2020-10-27	2020	14	immig	si	795	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-27-CD201027	3	0
+ParlaMint-ES_2020-10-28-CD201028.u154	2020-10-28	2020	14	mixed	no	2002	o33b694b7	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-10-28-CD201028	0	0
+ParlaMint-ES_2020-10-29-CD201029.u12	2020-10-29	2020	14	healt	no	1673	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-10-29-CD201029	0	0
+ParlaMint-ES_2020-11-11-CD201111.u48	2020-11-11	2020	14	macro	si	5835	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-11-11-CD201111	1	0
+ParlaMint-ES_2020-11-11-CD201111.u52	2020-11-11	2020	14	labor	no	5160	o5f4e625d	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2020-11-11-CD201111	5	0
+ParlaMint-ES_2020-11-18-CD201118-bis.u102	2020-11-18	2020	14	welfa	no	1376	od0af2a88	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2020-11-18-CD201118-bis	1	0
+ParlaMint-ES_2020-11-18-CD201118-bis.u122	2020-11-18	2020	14	immig	no	45	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-11-18-CD201118-bis	0	0
+ParlaMint-ES_2020-11-18-CD201118.u72	2020-11-18	2020	14	immig	si	347	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-11-18-CD201118	3	0
+ParlaMint-ES_2020-11-18-CD201118.u76	2020-11-18	2020	14	immig	si	337	o89c4f335	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2020-11-18-CD201118	0	0
+ParlaMint-ES_2020-11-18-CD201118.u87	2020-11-18	2020	14	immig	si	65	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-11-18-CD201118	1	0
+ParlaMint-ES_2020-11-18-CD201118.u89	2020-11-18	2020	14	immig	si	298	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2020-11-18-CD201118	0	0
+ParlaMint-ES_2020-11-18-CD201118.u91	2020-11-18	2020	14	immig	si	312	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-11-18-CD201118	3	0
+ParlaMint-ES_2020-11-18-CD201118.u93	2020-11-18	2020	14	immig	si	80	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2020-11-18-CD201118	1	0
+ParlaMint-ES_2020-11-18-CD201118.u143	2020-11-18	2020	14	civil	no	1642	o8023133d	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-11-18-CD201118	2	0
+ParlaMint-ES_2020-11-18-CD201118.u215	2020-11-18	2020	14	inter	no	522	o06005d95	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-11-18-CD201118	1	0
+ParlaMint-ES_2020-11-30-CD201130.u26	2020-11-30	2020	14	macro	no	1178	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-11-30-CD201130	2	0
+ParlaMint-ES_2020-12-01-CD201201.u2	2020-12-01	2020	14	inter	no	1658	o2089618d	-	-	-	Diputado/a	notMinister	F	ParlaMint-ES_2020-12-01-CD201201	1	0
+ParlaMint-ES_2020-12-01-CD201201.u65	2020-12-01	2020	14	lawcr	no	776	odfaed136	ECP-GeC	En Comú Podem - Guayem el Canvi	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-12-01-CD201201	0	0
+ParlaMint-ES_2020-12-01-CD201201.u91	2020-12-01	2020	14	macro	si	1170	o753ef74a	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-12-01-CD201201	3	0
+ParlaMint-ES_2020-12-01-CD201201.u117	2020-12-01	2020	14	educa	no	1123	o6a500b54	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-12-01-CD201201	4	0
+ParlaMint-ES_2020-12-01-CD201201.u127	2020-12-01	2020	14	macro	si	1038	oafa4d6da	NC-CCa-PNC	Nueva Canarias - Coalición Canaria - Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-12-01-CD201201	1	0
+ParlaMint-ES_2020-12-01-CD201201.u162	2020-12-01	2020	14	argic	si	1009	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-12-01-CD201201	1	0
+ParlaMint-ES_2020-12-02-CD201202.u201	2020-12-02	2020	14	welfa	si	2361	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2020-12-02-CD201202	3	0
+ParlaMint-ES_2020-12-02-CD201202.u207	2020-12-02	2020	14	welfa	si	1149	o17323ec6	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-12-02-CD201202	2	0
+ParlaMint-ES_2020-12-02-CD201202.u209	2020-12-02	2020	14	immig	si	1104	o320ab4d5	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-12-02-CD201202	0	0
+ParlaMint-ES_2020-12-02-CD201202.u211	2020-12-02	2020	14	mixed	si	920	oc11e4251	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2020-12-02-CD201202	2	0
+ParlaMint-ES_2020-12-02-CD201202.u213	2020-12-02	2020	14	immig	si	1017	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2020-12-02-CD201202	8	0
+ParlaMint-ES_2020-12-02-CD201202.u217	2020-12-02	2020	14	immig	si	422	ob82959c7	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2020-12-02-CD201202	4	0
+ParlaMint-ES_2020-12-03-CD201203.u33	2020-12-03	2020	14	macro	si	1054	oa9d693eb	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2020-12-03-CD201203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u19	2021-02-03	2021	14	immig	si	427	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	2	0
+ParlaMint-ES_2021-02-03-CD210203.u72	2021-02-03	2021	14	immig	no	237	o89c4f335	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2021-02-03-CD210203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u74	2021-02-03	2021	14	immig	si	193	odadaf21f	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	3	0
+ParlaMint-ES_2021-02-03-CD210203.u76	2021-02-03	2021	14	immig	si	92	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-02-03-CD210203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u78	2021-02-03	2021	14	immig	no	266	odadaf21f	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u80	2021-02-03	2021	14	immig	si	351	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-02-03-CD210203	0	0
+ParlaMint-ES_2021-02-03-CD210203.u91	2021-02-03	2021	14	immig	si	30	o73e47de1	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u93	2021-02-03	2021	14	immig	si	90	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-02-03-CD210203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u95	2021-02-03	2021	14	immig	si	353	o73e47de1	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	5	0
+ParlaMint-ES_2021-02-03-CD210203.u97	2021-02-03	2021	14	immig	no	335	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-02-03-CD210203	0	0
+ParlaMint-ES_2021-02-03-CD210203.u189	2021-02-03	2021	14	immig	si	1096	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-03-CD210203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u193	2021-02-03	2021	14	immig	si	887	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	2	0
+ParlaMint-ES_2021-02-03-CD210203.u195	2021-02-03	2021	14	civil	no	765	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-03-CD210203	5	0
+ParlaMint-ES_2021-02-03-CD210203.u205	2021-02-03	2021	14	immig	no	664	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	3	0
+ParlaMint-ES_2021-02-03-CD210203.u213	2021-02-03	2021	14	inter	no	935	o9f752409	Más País-Equo	Más País - Equo	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	1	0
+ParlaMint-ES_2021-02-03-CD210203.u217	2021-02-03	2021	14	immig	si	774	oc11e4251	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-03-CD210203	7	0
+ParlaMint-ES_2021-02-03-CD210203.u219	2021-02-03	2021	14	immig	si	822	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	8	0
+ParlaMint-ES_2021-02-03-CD210203.u221	2021-02-03	2021	14	immig	si	694	ob82959c7	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-03-CD210203	3	0
+ParlaMint-ES_2021-02-04-CD210204.u80	2021-02-04	2021	14	immig	no	493	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-04-CD210204	0	0
+ParlaMint-ES_2021-02-16-CD210216.u3	2021-02-16	2021	14	civil	no	1504	o6c1c5ac7	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-16-CD210216	4	0
+ParlaMint-ES_2021-02-16-CD210216.u19	2021-02-16	2021	14	civil	si	979	o3accd8f3	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-16-CD210216	2	0
+ParlaMint-ES_2021-02-16-CD210216.u86	2021-02-16	2021	14	immig	si	67	oabc08ce8	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-16-CD210216	0	0
+ParlaMint-ES_2021-02-23-CD210223.u37	2021-02-23	2021	14	civil	no	1159	oa71af297	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-23-CD210223	0	0
+ParlaMint-ES_2021-02-23-CD210223.u39	2021-02-23	2021	14	civil	no	1802	o22b71dae	PsdeG-PSOE	Partido dos Socialistas de Galicia - Partido Socialista Obrero Español	-	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-23-CD210223	2	0
+ParlaMint-ES_2021-02-23-CD210223.u45	2021-02-23	2021	14	civil	no	494	oa7337784	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-23-CD210223	1	0
+ParlaMint-ES_2021-02-23-CD210223.u53	2021-02-23	2021	14	civil	no	297	o36b31aca	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-23-CD210223	3	0
+ParlaMint-ES_2021-02-23-CD210223.u57	2021-02-23	2021	14	civil	no	665	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-23-CD210223	0	0
+ParlaMint-ES_2021-02-23-CD210223.u61	2021-02-23	2021	14	civil	no	927	o545cc70e	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-23-CD210223	0	0
+ParlaMint-ES_2021-02-23-CD210223.u65	2021-02-23	2021	14	civil	no	1219	oae48c2d1	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-23-CD210223	1	0
+ParlaMint-ES_2021-02-24-CD210224.u34	2021-02-24	2021	14	immig	si	259	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-02-24-CD210224	2	0
+ParlaMint-ES_2021-02-24-CD210224.u36	2021-02-24	2021	14	immig	si	343	oafa4d6da	NC-CCa-PNC	Nueva Canarias - Coalición Canaria - Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-24-CD210224	0	0
+ParlaMint-ES_2021-02-24-CD210224.u62	2021-02-24	2021	14	mixed	si	4334	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-24-CD210224	0	0
+ParlaMint-ES_2021-02-24-CD210224.u260	2021-02-24	2021	14	immig	no	743	oc0f95ff2	EC-UP	En Comú Podem - Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-02-24-CD210224	2	0
+ParlaMint-ES_2021-03-24-CD210324.u22	2021-03-24	2021	14	immig	no	418	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-03-24-CD210324	0	0
+ParlaMint-ES_2021-03-24-CD210324.u24	2021-03-24	2021	14	immig	no	402	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-03-24-CD210324	0	0
+ParlaMint-ES_2021-03-24-CD210324.u49	2021-03-24	2021	14	immig	no	18	oc9f1f328	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-03-24-CD210324	0	0
+ParlaMint-ES_2021-03-25-CD210325.u3	2021-03-25	2021	14	macro	no	2029	o5f4e625d	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2021-03-25-CD210325	0	0
+ParlaMint-ES_2021-04-20-CD210420.u79	2021-04-20	2021	14	labor	no	680	o06005d95	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-04-20-CD210420	2	0
+ParlaMint-ES_2021-04-20-CD210420.u118	2021-04-20	2021	14	civil	no	654	o9fa9e21d	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-04-20-CD210420	3	0
+ParlaMint-ES_2021-04-20-CD210420.u124	2021-04-20	2021	14	civil	no	525	oef7e8471	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-04-20-CD210420	1	0
+ParlaMint-ES_2021-04-21-CD210421.u14	2021-04-21	2021	14	immig	no	34	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-04-21-CD210421	1	0
+ParlaMint-ES_2021-04-21-CD210421.u18	2021-04-21	2021	14	immig	no	166	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-04-21-CD210421	1	0
+ParlaMint-ES_2021-04-21-CD210421.u22	2021-04-21	2021	14	immig	no	56	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-04-21-CD210421	0	0
+ParlaMint-ES_2021-04-21-CD210421.u179	2021-04-21	2021	14	lawcr	si	970	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-04-21-CD210421	1	0
+ParlaMint-ES_2021-04-22-CD210422.u10	2021-04-22	2021	14	civil	no	436	o36b31aca	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-04-22-CD210422	1	0
+ParlaMint-ES_2021-04-22-CD210422.u16	2021-04-22	2021	14	civil	no	939	o545cc70e	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-04-22-CD210422	0	0
+ParlaMint-ES_2021-05-12-CD210512.u136	2021-05-12	2021	14	immig	si	235	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2021-05-12-CD210512	3	0
+ParlaMint-ES_2021-05-12-CD210512.u138	2021-05-12	2021	14	immig	si	421	oafa4d6da	NC-CCa-PNC	Nueva Canarias - Coalición Canaria - Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-12-CD210512	2	0
+ParlaMint-ES_2021-05-12-CD210512.u140	2021-05-12	2021	14	immig	si	203	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2021-05-12-CD210512	1	0
+ParlaMint-ES_2021-05-18-CD210518.u68	2021-05-18	2021	14	immig	si	1153	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-05-18-CD210518	3	0
+ParlaMint-ES_2021-05-18-CD210518.u74	2021-05-18	2021	14	immig	no	444	oea0c3318	-	-	-	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-18-CD210518	0	0
+ParlaMint-ES_2021-05-18-CD210518.u76	2021-05-18	2021	14	immig	no	790	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-18-CD210518	2	0
+ParlaMint-ES_2021-05-18-CD210518.u80	2021-05-18	2021	14	immig	no	779	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-18-CD210518	1	0
+ParlaMint-ES_2021-05-18-CD210518.u90	2021-05-18	2021	14	inter	no	545	o05fc084c	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-18-CD210518	2	0
+ParlaMint-ES_2021-05-19-CD210519.u18	2021-05-19	2021	14	immig	no	114	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-19-CD210519	0	0
+ParlaMint-ES_2021-05-19-CD210519.u22	2021-05-19	2021	14	immig	no	378	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-19-CD210519	0	0
+ParlaMint-ES_2021-05-19-CD210519.u24	2021-05-19	2021	14	immig	no	405	ob4dce704	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-05-19-CD210519	0	0
+ParlaMint-ES_2021-05-19-CD210519.u107	2021-05-19	2021	14	immig	no	339	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-05-19-CD210519	0	0
+ParlaMint-ES_2021-05-20-CD210520.u22	2021-05-20	2021	14	civil	no	1145	oa71af297	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2021-05-20-CD210520	0	0
+ParlaMint-ES_2021-05-26-CD210526.u85	2021-05-26	2021	14	immig	no	22	o73e47de1	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-26-CD210526	0	0
+ParlaMint-ES_2021-05-26-CD210526.u89	2021-05-26	2021	14	immig	si	298	o73e47de1	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-05-26-CD210526	0	0
+ParlaMint-ES_2021-05-26-CD210526.u93	2021-05-26	2021	14	immig	no	170	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-05-26-CD210526	0	0
+ParlaMint-ES_2021-05-26-CD210526.u96	2021-05-26	2021	14	immig	no	70	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-05-26-CD210526	1	0
+ParlaMint-ES_2021-05-26-CD210526.u98	2021-05-26	2021	14	immig	no	139	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-05-26-CD210526	0	0
+ParlaMint-ES_2021-05-26-CD210526.u100	2021-05-26	2021	14	immig	si	295	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-05-26-CD210526	4	0
+ParlaMint-ES_2021-05-26-CD210526.u102	2021-05-26	2021	14	immig	no	272	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-05-26-CD210526	0	0
+ParlaMint-ES_2021-05-26-CD210526.u116	2021-05-26	2021	14	inter	no	1607	o2089618d	-	-	-	Diputado/a	notMinister	F	ParlaMint-ES_2021-05-26-CD210526	0	0
+ParlaMint-ES_2021-06-08-CD210608.u14	2021-06-08	2021	14	civil	no	1217	o6a4adb4a	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-08-CD210608	2	0
+ParlaMint-ES_2021-06-08-CD210608.u125	2021-06-08	2021	14	inter	no	677	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-08-CD210608	2	0
+ParlaMint-ES_2021-06-08-CD210608.u133	2021-06-08	2021	14	inter	no	821	oc0f95ff2	EC-UP	En Comú Podem - Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-08-CD210608	1	0
+ParlaMint-ES_2021-06-15-CD210615.u74	2021-06-15	2021	14	labor	no	1056	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-15-CD210615	4	0
+ParlaMint-ES_2021-06-16-CD210616.u147	2021-06-16	2021	14	inter	si	1990	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-16-CD210616	9	0
+ParlaMint-ES_2021-06-16-CD210616.u149	2021-06-16	2021	14	inter	no	1758	o2089618d	-	-	-	Diputado/a	notMinister	F	ParlaMint-ES_2021-06-16-CD210616	0	0
+ParlaMint-ES_2021-06-16-CD210616.u153	2021-06-16	2021	14	immig	no	500	o2089618d	-	-	-	Diputado/a	notMinister	F	ParlaMint-ES_2021-06-16-CD210616	0	0
+ParlaMint-ES_2021-06-22-CD210622.u127	2021-06-22	2021	14	civil	no	487	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-06-22-CD210622	3	0
+ParlaMint-ES_2021-06-23-CD210623.u200	2021-06-23	2021	14	inter	si	1196	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-23-CD210623	8	0
+ParlaMint-ES_2021-06-23-CD210623.u208	2021-06-23	2021	14	inter	si	739	o7af52ecd	PP-Foro	Partido Popular - Foro Asturias	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-23-CD210623	0	0
+ParlaMint-ES_2021-06-23-CD210623.u210	2021-06-23	2021	14	inter	no	811	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-06-23-CD210623	0	0
+ParlaMint-ES_2021-06-23-CD210623.u212	2021-06-23	2021	14	immig	no	14	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-06-23-CD210623	0	0
+ParlaMint-ES_2021-06-30-CD210630.u2	2021-06-30	2021	14	gover	si	10086	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-30-CD210630	1	0
+ParlaMint-ES_2021-06-30-CD210630.u28	2021-06-30	2021	14	lawcr	si	2536	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-30-CD210630	0	0
+ParlaMint-ES_2021-06-30-CD210630.u38	2021-06-30	2021	14	immig	si	493	oafa4d6da	NC-CCa-PNC	Nueva Canarias - Coalición Canaria - Partido Nacionalista Canario	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-30-CD210630	0	0
+ParlaMint-ES_2021-06-30-CD210630.u67	2021-06-30	2021	14	civil	si	5266	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-30-CD210630	0	0
+ParlaMint-ES_2021-06-30-CD210630.u93	2021-06-30	2021	14	immig	no	802	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-06-30-CD210630	3	0
+ParlaMint-ES_2021-09-13-CD210913.u68	2021-09-13	2021	14	energ	no	1970	o3233b45f	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-09-13-CD210913	4	0
+ParlaMint-ES_2021-09-22-CD210922.u166	2021-09-22	2021	14	civil	no	796	o234edcda	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-09-22-CD210922	4	0
+ParlaMint-ES_2021-09-23-CD210923.u4	2021-09-23	2021	14	housi	no	452	o3bbd79d3	TE	¡Teruel Existe!	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-09-23-CD210923	0	0
+ParlaMint-ES_2021-09-23-CD210923.u8	2021-09-23	2021	14	immig	si	416	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-09-23-CD210923	0	0
+ParlaMint-ES_2021-09-23-CD210923.u12	2021-09-23	2021	14	civil	no	901	o234edcda	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-09-23-CD210923	1	0
+ParlaMint-ES_2021-09-23-CD210923.u16	2021-09-23	2021	14	civil	si	904	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-09-23-CD210923	4	0
+ParlaMint-ES_2021-09-23-CD210923.u97	2021-09-23	2021	14	inter	no	789	ofbf8bcf6	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2021-09-23-CD210923	0	0
+ParlaMint-ES_2021-09-29-CD210929.u237	2021-09-29	2021	14	immig	si	573	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2021-09-29-CD210929	3	0
+ParlaMint-ES_2021-10-13-CD211013.u107	2021-10-13	2021	14	immig	no	309	o73e47de1	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-10-13-CD211013	0	0
+ParlaMint-ES_2021-10-13-CD211013.u187	2021-10-13	2021	14	healt	si	688	o2e861f2c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-10-13-CD211013	4	0
+ParlaMint-ES_2021-10-13-CD211013.u231	2021-10-13	2021	14	inter	no	794	o13c45ef2	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-10-13-CD211013	2	0
+ParlaMint-ES_2021-10-14-CD211014.u149	2021-10-14	2021	14	civil	no	5209	o4f47b7a5	UP	Unidas Podemos	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2021-10-14-CD211014	1	0
+ParlaMint-ES_2021-10-20-CD211020.u10	2021-10-20	2021	14	lawcr	no	380	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-10-20-CD211020	3	0
+ParlaMint-ES_2021-11-03-CD211103.u119	2021-11-03	2021	14	macro	si	802	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-11-03-CD211103	2	0
+ParlaMint-ES_2021-11-11-CD211111.u18	2021-11-11	2021	14	mixed	si	978	o6d829c32	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-11-11-CD211111	1	0
+ParlaMint-ES_2021-11-22-CD211122.u112	2021-11-22	2021	14	mixed	no	384	o36b31aca	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-11-22-CD211122	2	0
+ParlaMint-ES_2021-11-23-CD211123.u2	2021-11-23	2021	14	inter	no	2094	o1a581be4	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2021-11-23-CD211123	0	0
+ParlaMint-ES_2021-11-23-CD211123.u88	2021-11-23	2021	14	mixed	no	1553	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-11-23-CD211123	1	0
+ParlaMint-ES_2021-11-23-CD211123.u128	2021-11-23	2021	14	macro	si	1149	o753ef74a	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-11-23-CD211123	3	0
+ParlaMint-ES_2021-11-23-CD211123.u200	2021-11-23	2021	14	macro	si	1041	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-11-23-CD211123	2	0
+ParlaMint-ES_2021-11-24-CD211124.u217	2021-11-24	2021	14	welfa	no	2192	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2021-11-24-CD211124	1	0
+ParlaMint-ES_2021-11-24-CD211124.u219	2021-11-24	2021	14	mixed	no	1110	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-11-24-CD211124	2	0
+ParlaMint-ES_2021-11-24-CD211124.u225	2021-11-24	2021	14	immig	no	1266	of5c4ac46	ECP-GeC	En Comú Podem - Guayem el Canvi	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2021-11-24-CD211124	1	0
+ParlaMint-ES_2021-11-24-CD211124.u229	2021-11-24	2021	14	macro	si	973	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-11-24-CD211124	2	0
+ParlaMint-ES_2021-11-24-CD211124.u235	2021-11-24	2021	14	immig	si	431	ob82959c7	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2021-11-24-CD211124	1	0
+ParlaMint-ES_2021-12-01-CD211201.u55	2021-12-01	2021	14	immig	no	210	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-12-01-CD211201	1	0
+ParlaMint-ES_2021-12-01-CD211201.u57	2021-12-01	2021	14	immig	no	30	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-12-01-CD211201	1	0
+ParlaMint-ES_2021-12-01-CD211201.u59	2021-12-01	2021	14	immig	no	121	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-12-01-CD211201	0	0
+ParlaMint-ES_2021-12-01-CD211201.u61	2021-12-01	2021	14	immig	no	245	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-12-01-CD211201	1	0
+ParlaMint-ES_2021-12-01-CD211201.u63	2021-12-01	2021	14	immig	no	293	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-12-01-CD211201	1	0
+ParlaMint-ES_2021-12-01-CD211201.u65	2021-12-01	2021	14	immig	no	171	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-12-01-CD211201	1	0
+ParlaMint-ES_2021-12-01-CD211201.u69	2021-12-01	2021	14	immig	no	237	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-12-01-CD211201	1	0
+ParlaMint-ES_2021-12-01-CD211201.u71	2021-12-01	2021	14	immig	no	221	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-12-01-CD211201	2	0
+ParlaMint-ES_2021-12-01-CD211201.u73	2021-12-01	2021	14	immig	no	153	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2021-12-01-CD211201	0	0
+ParlaMint-ES_2021-12-16-CD211216.u36	2021-12-16	2021	14	macro	no	2652	o89c4f335	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2021-12-16-CD211216	0	0
+ParlaMint-ES_2021-12-22-CD211222.u18	2021-12-22	2021	14	immig	no	19	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2021-12-22-CD211222	0	0
+ParlaMint-ES_2021-12-22-CD211222.u162	2021-12-22	2021	14	immig	no	119	o35bdacaf	-	-	-	Diputado/a	notMinister	M	ParlaMint-ES_2021-12-22-CD211222	1	0
+ParlaMint-ES_2021-12-22-CD211222.u164	2021-12-22	2021	14	immig	no	1968	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-12-22-CD211222	6	0
+ParlaMint-ES_2021-12-22-CD211222.u168	2021-12-22	2021	14	immig	no	1689	o1a581be4	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2021-12-22-CD211222	9	0
+ParlaMint-ES_2021-12-22-CD211222.u170	2021-12-22	2021	14	immig	no	787	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2021-12-22-CD211222	2	0
+ParlaMint-ES_2021-12-22-CD211222.u172	2021-12-22	2021	14	immig	no	812	o1a581be4	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2021-12-22-CD211222	4	0
+ParlaMint-ES_2022-01-25-CD220125.u37	2022-01-25	2022	14	mixed	si	1006	o2e861f2c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-01-25-CD220125	5	0
+ParlaMint-ES_2022-02-02-CD220202.u226	2022-02-02	2022	14	immig	no	1162	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-02-CD220202	3	0
+ParlaMint-ES_2022-02-02-CD220202.u228	2022-02-02	2022	14	immig	si	330	o0c6e857d	CCa-PNC-NC	Coalición Canaria - Partido Nacionalista Canario - Nueva Canarias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-02-CD220202	3	0
+ParlaMint-ES_2022-02-02-CD220202.u230	2022-02-02	2022	14	immig	no	278	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-02-CD220202	0	0
+ParlaMint-ES_2022-02-02-CD220202.u232	2022-02-02	2022	14	immig	no	762	oe132e3b3	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-02-CD220202	6	0
+ParlaMint-ES_2022-02-02-CD220202.u234	2022-02-02	2022	14	immig	no	744	o9a56b2cf	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-02-CD220202	3	0
+ParlaMint-ES_2022-02-02-CD220202.u236	2022-02-02	2022	14	immig	si	677	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-02-CD220202	4	0
+ParlaMint-ES_2022-02-02-CD220202.u238	2022-02-02	2022	14	immig	si	774	o234edcda	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-02-CD220202	4	0
+ParlaMint-ES_2022-02-02-CD220202.u240	2022-02-02	2022	14	immig	no	253	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-02-CD220202	2	0
+ParlaMint-ES_2022-02-02-CD220202.u242	2022-02-02	2022	14	immig	no	428	o840dd7bc	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-02-CD220202	0	0
+ParlaMint-ES_2022-02-02-CD220202.u244	2022-02-02	2022	14	immig	no	39	o840dd7bc	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-02-CD220202	0	0
+ParlaMint-ES_2022-02-02-CD220202.u246	2022-02-02	2022	14	immig	no	621	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-02-CD220202	7	0
+ParlaMint-ES_2022-02-02-CD220202.u248	2022-02-02	2022	14	immig	si	827	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-02-CD220202	6	0
+ParlaMint-ES_2022-02-02-CD220202.u252	2022-02-02	2022	14	immig	no	874	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-02-CD220202	11	0
+ParlaMint-ES_2022-02-15-CD220215.u33	2022-02-15	2022	14	immig	no	1768	o726a8b2e	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	7	0
+ParlaMint-ES_2022-02-15-CD220215.u35	2022-02-15	2022	14	immig	no	50	o726a8b2e	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	0	0
+ParlaMint-ES_2022-02-15-CD220215.u37	2022-02-15	2022	14	immig	no	1384	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	2	0
+ParlaMint-ES_2022-02-15-CD220215.u39	2022-02-15	2022	14	immig	no	753	o726a8b2e	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	3	0
+ParlaMint-ES_2022-02-15-CD220215.u41	2022-02-15	2022	14	immig	no	56	o726a8b2e	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	0	0
+ParlaMint-ES_2022-02-15-CD220215.u43	2022-02-15	2022	14	immig	no	761	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	3	0
+ParlaMint-ES_2022-02-15-CD220215.u45	2022-02-15	2022	14	immig	no	467	o7af52ecd	PP-Foro	Partido Popular - Foro Asturias	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	1	0
+ParlaMint-ES_2022-02-15-CD220215.u47	2022-02-15	2022	14	immig	no	683	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-15-CD220215	4	0
+ParlaMint-ES_2022-02-15-CD220215.u51	2022-02-15	2022	14	civil	no	885	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	1	0
+ParlaMint-ES_2022-02-15-CD220215.u53	2022-02-15	2022	14	immig	no	914	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	0	0
+ParlaMint-ES_2022-02-15-CD220215.u57	2022-02-15	2022	14	civil	no	740	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-15-CD220215	7	0
+ParlaMint-ES_2022-02-15-CD220215.u61	2022-02-15	2022	14	immig	no	1059	o7dd4b5c1	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-15-CD220215	0	0
+ParlaMint-ES_2022-02-15-CD220215.u63	2022-02-15	2022	14	immig	no	101	o7dd4b5c1	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-15-CD220215	0	0
+ParlaMint-ES_2022-02-15-CD220215.u65	2022-02-15	2022	14	immig	no	939	o4562560f	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-15-CD220215	1	0
+ParlaMint-ES_2022-02-15-CD220215.u68	2022-02-15	2022	14	immig	si	1172	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-15-CD220215	4	0
+ParlaMint-ES_2022-02-15-CD220215.u74	2022-02-15	2022	14	immig	no	816	o1989b386	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	2	0
+ParlaMint-ES_2022-02-15-CD220215.u78	2022-02-15	2022	14	immig	no	685	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	2	0
+ParlaMint-ES_2022-02-15-CD220215.u82	2022-02-15	2022	14	immig	no	583	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-15-CD220215	0	0
+ParlaMint-ES_2022-02-15-CD220215.u88	2022-02-15	2022	14	immig	no	824	o3271bd72	ECP-GeC	En Comú Podem - Guayem el Canvi	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	2	0
+ParlaMint-ES_2022-02-15-CD220215.u90	2022-02-15	2022	14	immig	si	752	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	4	0
+ParlaMint-ES_2022-02-15-CD220215.u92	2022-02-15	2022	14	immig	no	65	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	0	0
+ParlaMint-ES_2022-02-15-CD220215.u94	2022-02-15	2022	14	immig	no	677	ob82959c7	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-02-15-CD220215	4	0
+ParlaMint-ES_2022-02-16-CD220216.u173	2022-02-16	2022	14	lawcr	si	1893	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-16-CD220216	3	0
+ParlaMint-ES_2022-02-24-CD220224.u26	2022-02-24	2022	14	macro	no	650	oc37e6389	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-24-CD220224	0	0
+ParlaMint-ES_2022-02-24-CD220224.u35	2022-02-24	2022	14	macro	no	463	oe133c758	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-02-24-CD220224	0	0
+ParlaMint-ES_2022-03-02-CD220302.u2	2022-03-02	2022	14	inter	no	8416	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	6	1
+ParlaMint-ES_2022-03-02-CD220302.u8	2022-03-02	2022	14	inter	no	2031	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	4	1
+ParlaMint-ES_2022-03-02-CD220302.u14	2022-03-02	2022	14	inter	no	1569	oef7e8471	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	6	1
+ParlaMint-ES_2022-03-02-CD220302.u20	2022-03-02	2022	14	inter	no	816	o9f752409	Más País-Equo	Más País - Equo	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	8	1
+ParlaMint-ES_2022-03-02-CD220302.u50	2022-03-02	2022	14	inter	no	2481	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	3	1
+ParlaMint-ES_2022-03-02-CD220302.u52	2022-03-02	2022	14	immig	no	472	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	1	0
+ParlaMint-ES_2022-03-02-CD220302.u54	2022-03-02	2022	14	inter	no	5839	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	5	1
+ParlaMint-ES_2022-03-02-CD220302.u66	2022-03-02	2022	14	immig	si	664	o1b8b0b2e	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-02-CD220302	4	1
+ParlaMint-ES_2022-03-09-CD220309.u102	2022-03-09	2022	14	immig	no	343	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-09-CD220309	2	0
+ParlaMint-ES_2022-03-09-CD220309.u104	2022-03-09	2022	14	immig	no	187	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-03-09-CD220309	0	0
+ParlaMint-ES_2022-03-09-CD220309.u108	2022-03-09	2022	14	immig	no	171	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-03-09-CD220309	0	0
+ParlaMint-ES_2022-03-09-CD220309.u112	2022-03-09	2022	14	immig	no	239	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-03-09-CD220309	0	0
+ParlaMint-ES_2022-03-09-CD220309.u144	2022-03-09	2022	14	immig	no	1735	o6d829c32	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-09-CD220309	7	1
+ParlaMint-ES_2022-03-09-CD220309.u146	2022-03-09	2022	14	immig	no	1619	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-03-09-CD220309	3	1
+ParlaMint-ES_2022-03-09-CD220309.u148	2022-03-09	2022	14	immig	no	780	o6d829c32	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-09-CD220309	1	1
+ParlaMint-ES_2022-03-09-CD220309.u156	2022-03-09	2022	14	mixed	no	784	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-03-09-CD220309	0	1
+ParlaMint-ES_2022-03-09-CD220309.u159	2022-03-09	2022	14	inter	si	2120	o8a20c581	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-09-CD220309	3	0
+ParlaMint-ES_2022-03-09-CD220309.u161	2022-03-09	2022	14	immig	no	1814	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-03-09-CD220309	0	0
+ParlaMint-ES_2022-03-09-CD220309.u163	2022-03-09	2022	14	immig	no	737	o8a20c581	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-09-CD220309	0	0
+ParlaMint-ES_2022-03-09-CD220309.u165	2022-03-09	2022	14	immig	no	863	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-03-09-CD220309	0	0
+ParlaMint-ES_2022-03-16-CD220316.u109	2022-03-16	2022	14	immig	no	207	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2022-03-16-CD220316	2	1
+ParlaMint-ES_2022-03-16-CD220316.u135	2022-03-16	2022	14	immig	no	990	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	4	0
+ParlaMint-ES_2022-03-16-CD220316.u137	2022-03-16	2022	14	immig	si	827	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-16-CD220316	9	1
+ParlaMint-ES_2022-03-16-CD220316.u145	2022-03-16	2022	14	immig	no	786	o7af52ecd	PP-Foro	Partido Popular - Foro Asturias	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	0	0
+ParlaMint-ES_2022-03-16-CD220316.u147	2022-03-16	2022	14	immig	no	761	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	6	1
+ParlaMint-ES_2022-03-16-CD220316.u149	2022-03-16	2022	14	immig	no	406	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	0	0
+ParlaMint-ES_2022-03-16-CD220316.u151	2022-03-16	2022	14	immig	no	936	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	5	0
+ParlaMint-ES_2022-03-16-CD220316.u153	2022-03-16	2022	14	immig	no	333	o840dd7bc	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	0	0
+ParlaMint-ES_2022-03-16-CD220316.u155	2022-03-16	2022	14	immig	no	437	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-16-CD220316	2	0
+ParlaMint-ES_2022-03-16-CD220316.u157	2022-03-16	2022	14	immig	no	245	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-16-CD220316	1	0
+ParlaMint-ES_2022-03-16-CD220316.u159	2022-03-16	2022	14	immig	si	443	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-16-CD220316	3	0
+ParlaMint-ES_2022-03-16-CD220316.u161	2022-03-16	2022	14	immig	si	811	odfaed136	ECP-GeC	En Comú Podem - Guayem el Canvi	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	7	1
+ParlaMint-ES_2022-03-16-CD220316.u163	2022-03-16	2022	14	immig	no	903	o2afd5f18	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-16-CD220316	5	0
+ParlaMint-ES_2022-03-16-CD220316.u168	2022-03-16	2022	14	immig	si	1042	o6d829c32	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	5	1
+ParlaMint-ES_2022-03-16-CD220316.u174	2022-03-16	2022	14	immig	no	716	o4334a693	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	0	1
+ParlaMint-ES_2022-03-16-CD220316.u180	2022-03-16	2022	14	immig	no	284	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	1	0
+ParlaMint-ES_2022-03-16-CD220316.u182	2022-03-16	2022	14	immig	no	640	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-16-CD220316	5	0
+ParlaMint-ES_2022-03-16-CD220316.u184	2022-03-16	2022	14	immig	no	44	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-03-16-CD220316	0	0
+ParlaMint-ES_2022-03-16-CD220316.u186	2022-03-16	2022	14	immig	no	709	o0bd296fd	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	7	1
+ParlaMint-ES_2022-03-16-CD220316.u188	2022-03-16	2022	14	immig	no	725	o4fde2ae2	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-16-CD220316	3	1
+ParlaMint-ES_2022-03-23-CD220323.u17	2022-03-23	2022	14	immig	no	273	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-23-CD220323	8	0
+ParlaMint-ES_2022-03-30-CD220330.u4	2022-03-30	2022	14	macro	no	11563	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-30-CD220330	26	1
+ParlaMint-ES_2022-03-30-CD220330.u20	2022-03-30	2022	14	inter	si	2648	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-30-CD220330	1	1
+ParlaMint-ES_2022-03-30-CD220330.u46	2022-03-30	2022	14	inter	si	3259	o0366a158	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-30-CD220330	0	1
+ParlaMint-ES_2022-03-30-CD220330.u70	2022-03-30	2022	14	macro	no	8811	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-03-30-CD220330	2	1
+ParlaMint-ES_2022-06-28-CD220628.u60	2022-06-28	2022	14	educa	no	750	o85237899	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	4	0
+ParlaMint-ES_2022-06-28-CD220628.u139	2022-06-28	2022	14	immig	no	969	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	11	1
+ParlaMint-ES_2022-06-28-CD220628.u141	2022-06-28	2022	14	immig	no	34	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	0	0
+ParlaMint-ES_2022-06-28-CD220628.u143	2022-06-28	2022	14	immig	no	812	oc11e4251	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	6	1
+ParlaMint-ES_2022-06-28-CD220628.u147	2022-06-28	2022	14	immig	no	451	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	0	0
+ParlaMint-ES_2022-06-28-CD220628.u149	2022-06-28	2022	14	immig	no	735	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	4	0
+ParlaMint-ES_2022-06-28-CD220628.u153	2022-06-28	2022	14	immig	no	428	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	4	0
+ParlaMint-ES_2022-06-28-CD220628.u155	2022-06-28	2022	14	immig	no	164	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	2	0
+ParlaMint-ES_2022-06-28-CD220628.u157	2022-06-28	2022	14	immig	no	337	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	3	0
+ParlaMint-ES_2022-06-28-CD220628.u159	2022-06-28	2022	14	immig	no	467	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	8	0
+ParlaMint-ES_2022-06-28-CD220628.u161	2022-06-28	2022	14	immig	no	23	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	0	0
+ParlaMint-ES_2022-06-28-CD220628.u163	2022-06-28	2022	14	immig	no	162	o36b31aca	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	0	0
+ParlaMint-ES_2022-06-28-CD220628.u165	2022-06-28	2022	14	immig	no	156	ode948246	Més Compromís	Més Compromís	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	1	0
+ParlaMint-ES_2022-06-28-CD220628.u167	2022-06-28	2022	14	immig	no	500	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	1	1
+ParlaMint-ES_2022-06-28-CD220628.u169	2022-06-28	2022	14	immig	no	246	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	2	0
+ParlaMint-ES_2022-06-28-CD220628.u171	2022-06-28	2022	14	immig	no	445	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-28-CD220628	3	0
+ParlaMint-ES_2022-06-28-CD220628.u175	2022-06-28	2022	14	immig	no	583	o4fa18884	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	1	0
+ParlaMint-ES_2022-06-28-CD220628.u179	2022-06-28	2022	14	immig	no	42	o4fa18884	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	0	0
+ParlaMint-ES_2022-06-28-CD220628.u183	2022-06-28	2022	14	immig	no	253	o25119c56	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	-	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	0	0
+ParlaMint-ES_2022-06-28-CD220628.u185	2022-06-28	2022	14	immig	no	230	o25119c56	PSC-PSOE	Partido Socialista de Cataluya - Partido Socialista Obrero Español	-	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-28-CD220628	1	0
+ParlaMint-ES_2022-06-29-CD220629.u61	2022-06-29	2022	14	immig	no	235	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-06-29-CD220629	1	0
+ParlaMint-ES_2022-06-29-CD220629.u63	2022-06-29	2022	14	immig	no	315	oae48c2d1	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-29-CD220629	0	0
+ParlaMint-ES_2022-06-29-CD220629.u65	2022-06-29	2022	14	immig	no	205	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-06-29-CD220629	0	0
+ParlaMint-ES_2022-06-29-CD220629.u67	2022-06-29	2022	14	immig	no	229	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-29-CD220629	0	0
+ParlaMint-ES_2022-06-29-CD220629.u69	2022-06-29	2022	14	immig	no	216	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-06-29-CD220629	2	0
+ParlaMint-ES_2022-06-29-CD220629.u71	2022-06-29	2022	14	immig	no	217	o486740b7	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-29-CD220629	1	0
+ParlaMint-ES_2022-06-29-CD220629.u73	2022-06-29	2022	14	immig	no	222	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-06-29-CD220629	1	0
+ParlaMint-ES_2022-06-29-CD220629.u77	2022-06-29	2022	14	immig	no	203	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-06-29-CD220629	0	0
+ParlaMint-ES_2022-06-29-CD220629.u181	2022-06-29	2022	14	inter	no	883	of1da4f37	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-29-CD220629	3	0
+ParlaMint-ES_2022-06-29-CD220629.u201	2022-06-29	2022	14	defen	no	908	o3271bd72	ECP-GeC	En Comú Podem - Guayem el Canvi	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-29-CD220629	2	1
+ParlaMint-ES_2022-06-30-CD220630.u182	2022-06-30	2022	14	immig	no	835	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-30-CD220630	5	1
+ParlaMint-ES_2022-06-30-CD220630.u186	2022-06-30	2022	14	immig	no	44	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-06-30-CD220630	1	0
+ParlaMint-ES_2022-06-30-CD220630.u188	2022-06-30	2022	14	civil	no	918	odfaed136	ECP-GeC	En Comú Podem - Guayem el Canvi	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-06-30-CD220630	1	0
+ParlaMint-ES_2022-07-12-CD220712.u47	2022-07-12	2022	14	civil	si	5198	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-12-CD220712	0	1
+ParlaMint-ES_2022-07-12-CD220712.u51	2022-07-12	2022	14	macro	no	3091	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-12-CD220712	4	1
+ParlaMint-ES_2022-07-12-CD220712.u63	2022-07-12	2022	14	mixed	no	2870	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-12-CD220712	5	1
+ParlaMint-ES_2022-07-12-CD220712.u67	2022-07-12	2022	14	mixed	no	1281	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-12-CD220712	3	1
+ParlaMint-ES_2022-07-13-CD220713.u111	2022-07-13	2022	14	mixed	no	4794	o1b8b0b2e	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-13-CD220713	1	1
+ParlaMint-ES_2022-07-14-CD220714.u20	2022-07-14	2022	14	civil	no	1015	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-14-CD220714	1	0
+ParlaMint-ES_2022-07-14-CD220714.u22	2022-07-14	2022	14	energ	no	1215	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-14-CD220714	1	0
+ParlaMint-ES_2022-07-14-CD220714.u64	2022-07-14	2022	14	gover	no	2512	o2805c4c2	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-07-14-CD220714	2	1
+ParlaMint-ES_2022-08-25-CD220825.u151	2022-08-25	2022	14	immig	no	24	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-08-25-CD220825	1	0
+ParlaMint-ES_2022-08-25-CD220825.u153	2022-08-25	2022	14	immig	no	79	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-08-25-CD220825	1	0
+ParlaMint-ES_2022-09-15-CD220915.u89	2022-09-15	2022	14	inter	si	992	o01dd1d6c	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-15-CD220915	4	0
+ParlaMint-ES_2022-09-15-CD220915.u95	2022-09-15	2022	14	immig	no	922	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-15-CD220915	1	0
+ParlaMint-ES_2022-09-15-CD220915.u99	2022-09-15	2022	14	inter	no	1291	o1274918a	PP-Foro	Partido Popular - Foro Asturias	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-15-CD220915	0	0
+ParlaMint-ES_2022-09-21-CD220921.u100	2022-09-21	2022	14	immig	no	180	oc68d7588	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	3	0
+ParlaMint-ES_2022-09-21-CD220921.u102	2022-09-21	2022	14	immig	si	106	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u104	2022-09-21	2022	14	immig	si	148	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u106	2022-09-21	2022	14	immig	no	196	oc68d7588	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	1	0
+ParlaMint-ES_2022-09-21-CD220921.u108	2022-09-21	2022	14	immig	no	175	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u166	2022-09-21	2022	14	mixed	si	2827	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u168	2022-09-21	2022	14	mixed	no	1657	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	6	0
+ParlaMint-ES_2022-09-21-CD220921.u170	2022-09-21	2022	14	immig	no	1623	o6fd45d10	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	16	0
+ParlaMint-ES_2022-09-21-CD220921.u176	2022-09-21	2022	14	immig	no	1389	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	4	1
+ParlaMint-ES_2022-09-21-CD220921.u178	2022-09-21	2022	14	immig	no	83	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u180	2022-09-21	2022	14	immig	no	23	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u182	2022-09-21	2022	14	immig	no	1374	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	9	0
+ParlaMint-ES_2022-09-21-CD220921.u184	2022-09-21	2022	14	immig	no	95	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u188	2022-09-21	2022	14	civil	no	1220	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	2	0
+ParlaMint-ES_2022-09-21-CD220921.u192	2022-09-21	2022	14	immig	no	706	o840dd7bc	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u194	2022-09-21	2022	14	inter	no	511	o36b31aca	BNG	Bloque Nacionalista Galego	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	1	0
+ParlaMint-ES_2022-09-21-CD220921.u196	2022-09-21	2022	14	lawcr	no	1766	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	1	0
+ParlaMint-ES_2022-09-21-CD220921.u198	2022-09-21	2022	14	inter	no	1246	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	14	0
+ParlaMint-ES_2022-09-21-CD220921.u200	2022-09-21	2022	14	immig	no	1504	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	5	0
+ParlaMint-ES_2022-09-21-CD220921.u202	2022-09-21	2022	14	immig	no	1261	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	2	0
+ParlaMint-ES_2022-09-21-CD220921.u204	2022-09-21	2022	14	immig	no	1522	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	2	0
+ParlaMint-ES_2022-09-21-CD220921.u206	2022-09-21	2022	14	lawcr	no	6030	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-09-21-CD220921	9	0
+ParlaMint-ES_2022-09-21-CD220921.u208	2022-09-21	2022	14	immig	si	863	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	6	0
+ParlaMint-ES_2022-09-21-CD220921.u212	2022-09-21	2022	14	immig	no	755	o6fd45d10	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	6	0
+ParlaMint-ES_2022-09-21-CD220921.u218	2022-09-21	2022	14	immig	no	853	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	6	0
+ParlaMint-ES_2022-09-21-CD220921.u222	2022-09-21	2022	14	immig	no	689	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	5	0
+ParlaMint-ES_2022-09-21-CD220921.u224	2022-09-21	2022	14	immig	no	707	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	1	0
+ParlaMint-ES_2022-09-21-CD220921.u226	2022-09-21	2022	14	immig	no	779	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	4	0
+ParlaMint-ES_2022-09-21-CD220921.u230	2022-09-21	2022	14	mixed	no	791	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-21-CD220921	4	0
+ParlaMint-ES_2022-09-21-CD220921.u232	2022-09-21	2022	14	immig	no	148	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u234	2022-09-21	2022	14	immig	no	674	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-21-CD220921	0	0
+ParlaMint-ES_2022-09-21-CD220921.u236	2022-09-21	2022	14	immig	no	1735	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-09-21-CD220921	5	0
+ParlaMint-ES_2022-09-22-CD220922.u51	2022-09-22	2022	14	healt	no	2481	o13a24b20	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2022-09-22-CD220922	1	0
+ParlaMint-ES_2022-09-28-CD220928.u118	2022-09-28	2022	14	inter	no	603	o27cde129	UP	Unidas Podemos	Coalition	Diputado/a	Minister	F	ParlaMint-ES_2022-09-28-CD220928	0	0
+ParlaMint-ES_2022-09-29-CD220929.u20	2022-09-29	2022	14	lawcr	no	1001	o2afd5f18	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-29-CD220929	0	0
+ParlaMint-ES_2022-09-29-CD220929.u77	2022-09-29	2022	14	civil	no	376	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-29-CD220929	1	0
+ParlaMint-ES_2022-09-29-CD220929.u97	2022-09-29	2022	14	labor	no	880	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-29-CD220929	3	0
+ParlaMint-ES_2022-09-29-CD220929.u130	2022-09-29	2022	14	labor	no	1278	obc41a661	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-09-29-CD220929	1	0
+ParlaMint-ES_2022-09-29-CD220929.u157	2022-09-29	2022	14	civil	no	1728	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-29-CD220929	0	0
+ParlaMint-ES_2022-09-29-CD220929.u179	2022-09-29	2022	14	lawcr	no	1040	o53c97c7a	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-09-29-CD220929	1	0
+ParlaMint-ES_2022-10-04-CD221004.u82	2022-10-04	2022	14	immig	si	677	o2e861f2c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-10-04-CD221004	0	0
+ParlaMint-ES_2022-10-05-CD221005.u167	2022-10-05	2022	14	immig	no	347	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2022-10-05-CD221005	1	0
+ParlaMint-ES_2022-10-05-CD221005.u171	2022-10-05	2022	14	immig	si	148	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2022-10-05-CD221005	1	0
+ParlaMint-ES_2022-10-05-CD221005.u175	2022-10-05	2022	14	immig	si	277	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2022-10-05-CD221005	1	0
+ParlaMint-ES_2022-10-13-CD221013.u22	2022-10-13	2022	14	macro	no	2677	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-10-13-CD221013	2	0
+ParlaMint-ES_2022-10-13-CD221013.u64	2022-10-13	2022	14	labor	no	3857	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-10-13-CD221013	0	1
+ParlaMint-ES_2022-11-03-CD221103.u128	2022-11-03	2022	14	mixed	no	1101	o234edcda	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-03-CD221103	2	1
+ParlaMint-ES_2022-11-03-CD221103.u138	2022-11-03	2022	14	immig	no	955	o8bff13bb	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-03-CD221103	3	1
+ParlaMint-ES_2022-11-03-CD221103.u148	2022-11-03	2022	14	immig	no	916	o9a56b2cf	PSE-EE-PSOE	Partido Socialista de Euskadi - Euskadiko Ezkerra - Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-03-CD221103	1	0
+ParlaMint-ES_2022-11-22-CD221122.u22	2022-11-22	2022	14	inter	no	2440	o1a581be4	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2022-11-22-CD221122	0	1
+ParlaMint-ES_2022-11-22-CD221122.u114	2022-11-22	2022	14	immig	si	1223	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-22-CD221122	0	0
+ParlaMint-ES_2022-11-22-CD221122.u122	2022-11-22	2022	14	lawcr	no	1130	o6fd45d10	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-22-CD221122	2	0
+ParlaMint-ES_2022-11-22-CD221122.u126	2022-11-22	2022	14	lawcr	no	1125	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-22-CD221122	0	0
+ParlaMint-ES_2022-11-23-CD221123.u257	2022-11-23	2022	14	mixed	no	568	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2022-11-23-CD221123	2	1
+ParlaMint-ES_2022-11-23-CD221123.u259	2022-11-23	2022	14	labor	no	2323	oc548b064	-	-	-	Diputado/a	Minister	M	ParlaMint-ES_2022-11-23-CD221123	3	1
+ParlaMint-ES_2022-11-23-CD221123.u265	2022-11-23	2022	14	immig	si	477	oa9cacdaa	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-23-CD221123	4	0
+ParlaMint-ES_2022-11-23-CD221123.u267	2022-11-23	2022	14	immig	no	1030	oc11e4251	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-23-CD221123	3	1
+ParlaMint-ES_2022-11-23-CD221123.u269	2022-11-23	2022	14	immig	si	1054	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-23-CD221123	3	0
+ParlaMint-ES_2022-11-23-CD221123.u273	2022-11-23	2022	14	immig	no	46	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-23-CD221123	1	0
+ParlaMint-ES_2022-11-23-CD221123.u275	2022-11-23	2022	14	welfa	no	905	ob82959c7	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-23-CD221123	4	1
+ParlaMint-ES_2022-11-29-CD221129.u65	2022-11-29	2022	14	civil	no	708	o1989b386	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-29-CD221129	0	0
+ParlaMint-ES_2022-11-30-CD221130.u157	2022-11-30	2022	14	mixed	no	2755	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-11-30-CD221130	7	0
+ParlaMint-ES_2022-11-30-CD221130.u163	2022-11-30	2022	14	lawcr	no	1685	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	6	0
+ParlaMint-ES_2022-11-30-CD221130.u167	2022-11-30	2022	14	immig	no	1532	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	4	1
+ParlaMint-ES_2022-11-30-CD221130.u171	2022-11-30	2022	14	immig	no	1340	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	7	0
+ParlaMint-ES_2022-11-30-CD221130.u173	2022-11-30	2022	14	immig	no	1652	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	1	0
+ParlaMint-ES_2022-11-30-CD221130.u177	2022-11-30	2022	14	immig	no	1369	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	3	0
+ParlaMint-ES_2022-11-30-CD221130.u179	2022-11-30	2022	14	immig	no	41	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	0	0
+ParlaMint-ES_2022-11-30-CD221130.u181	2022-11-30	2022	14	immig	no	1581	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	1	0
+ParlaMint-ES_2022-11-30-CD221130.u183	2022-11-30	2022	14	immig	no	663	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	4	0
+ParlaMint-ES_2022-11-30-CD221130.u189	2022-11-30	2022	14	immig	no	1469	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	2	0
+ParlaMint-ES_2022-11-30-CD221130.u191	2022-11-30	2022	14	immig	no	2360	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-11-30-CD221130	2	0
+ParlaMint-ES_2022-11-30-CD221130.u195	2022-11-30	2022	14	immig	no	763	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	0	1
+ParlaMint-ES_2022-11-30-CD221130.u197	2022-11-30	2022	14	immig	no	575	o6d829c32	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	0	0
+ParlaMint-ES_2022-11-30-CD221130.u199	2022-11-30	2022	14	immig	no	723	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	1	0
+ParlaMint-ES_2022-11-30-CD221130.u201	2022-11-30	2022	14	immig	no	647	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	2	0
+ParlaMint-ES_2022-11-30-CD221130.u205	2022-11-30	2022	14	immig	no	58	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	0	0
+ParlaMint-ES_2022-11-30-CD221130.u207	2022-11-30	2022	14	immig	no	14	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	0	0
+ParlaMint-ES_2022-11-30-CD221130.u209	2022-11-30	2022	14	immig	no	913	o0adae72a	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-11-30-CD221130	2	0
+ParlaMint-ES_2022-11-30-CD221130.u211	2022-11-30	2022	14	lawcr	no	919	o90bb8263	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	0	0
+ParlaMint-ES_2022-11-30-CD221130.u213	2022-11-30	2022	14	immig	no	656	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	3	0
+ParlaMint-ES_2022-11-30-CD221130.u215	2022-11-30	2022	14	inter	no	837	oce0b1cd4	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	1	0
+ParlaMint-ES_2022-11-30-CD221130.u217	2022-11-30	2022	14	immig	no	806	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-11-30-CD221130	0	0
+ParlaMint-ES_2022-11-30-CD221130.u219	2022-11-30	2022	14	immig	no	779	o0a033816	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	Minister	M	ParlaMint-ES_2022-11-30-CD221130	0	1
+ParlaMint-ES_2022-12-01-CD221201.u14	2022-12-01	2022	14	immig	no	1410	o6d829c32	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-12-01-CD221201	0	0
+ParlaMint-ES_2022-12-20-CD221220.u4	2022-12-20	2022	14	immig	no	1630	odd5ad240	Vox	Vox	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-20-CD221220	0	0
+ParlaMint-ES_2022-12-20-CD221220.u10	2022-12-20	2022	14	immig	no	555	o6324afb8	CUP-PR	Candidatura d'Unitat Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-20-CD221220	1	0
+ParlaMint-ES_2022-12-20-CD221220.u12	2022-12-20	2022	14	mixed	no	803	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-12-20-CD221220	0	0
+ParlaMint-ES_2022-12-20-CD221220.u14	2022-12-20	2022	14	mixed	no	1147	o0366a158	Cs	Ciudadanos	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-12-20-CD221220	2	0
+ParlaMint-ES_2022-12-20-CD221220.u24	2022-12-20	2022	14	immig	no	546	o840dd7bc	JxCat-Junts	Junts per Catalunya	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2022-12-20-CD221220	0	0
+ParlaMint-ES_2022-12-20-CD221220.u26	2022-12-20	2022	14	immig	no	832	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-20-CD221220	9	0
+ParlaMint-ES_2022-12-20-CD221220.u28	2022-12-20	2022	14	housi	no	974	o05fc084c	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2022-12-20-CD221220	3	0
+ParlaMint-ES_2022-12-20-CD221220.u30	2022-12-20	2022	14	housi	no	1037	o0409cb2b	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-20-CD221220	2	0
+ParlaMint-ES_2022-12-20-CD221220.u32	2022-12-20	2022	14	civil	no	1133	o4562560f	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-20-CD221220	2	0
+ParlaMint-ES_2022-12-21-CD221221.u177	2022-12-21	2022	14	civil	no	1834	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-21-CD221221	2	0
+ParlaMint-ES_2022-12-21-CD221221.u187	2022-12-21	2022	14	immig	no	368	o042e2153	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-21-CD221221	1	0
+ParlaMint-ES_2022-12-21-CD221221.u266	2022-12-21	2022	14	civil	no	864	o3accd8f3	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-21-CD221221	2	0
+ParlaMint-ES_2022-12-21-CD221221.u282	2022-12-21	2022	14	civil	no	911	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-21-CD221221	4	0
+ParlaMint-ES_2022-12-22-CD221222.u13	2022-12-22	2022	14	gover	no	894	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2022-12-22-CD221222	3	0
+ParlaMint-ES_2023-01-24-CD230124.u108	2023-01-24	2023	14	inter	si	6871	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-01-24-CD230124	2	1
+ParlaMint-ES_2023-01-24-CD230124.u152	2023-01-24	2023	14	inter	no	2702	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2023-01-24-CD230124	1	1
+ParlaMint-ES_2023-01-24-CD230124.u194	2023-01-24	2023	14	civil	no	4266	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-01-24-CD230124	0	1
+ParlaMint-ES_2023-01-24-CD230124.u198	2023-01-24	2023	14	mixed	si	500	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-01-24-CD230124	0	1
+ParlaMint-ES_2023-01-24-CD230124.u200	2023-01-24	2023	14	immig	no	1007	ob58544f3	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-01-24-CD230124	1	1
+ParlaMint-ES_2023-01-24-CD230124.u222	2023-01-24	2023	14	immig	no	583	o48066990	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2023-01-24-CD230124	1	0
+ParlaMint-ES_2023-02-08-CD230208.u13	2023-02-08	2023	14	immig	no	81	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-08-CD230208	0	0
+ParlaMint-ES_2023-02-08-CD230208.u19	2023-02-08	2023	14	immig	no	342	o573b458c	Vox	Vox	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-08-CD230208	0	0
+ParlaMint-ES_2023-02-08-CD230208.u182	2023-02-08	2023	14	immig	no	1326	o8a20c581	PP	Partido Popular	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-08-CD230208	1	0
+ParlaMint-ES_2023-02-08-CD230208.u186	2023-02-08	2023	14	immig	no	32	o3accd8f3	EH Bildu	Euskal Herria Bildu	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2023-02-08-CD230208	0	0
+ParlaMint-ES_2023-02-08-CD230208.u196	2023-02-08	2023	14	immig	no	556	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-08-CD230208	0	0
+ParlaMint-ES_2023-02-08-CD230208.u202	2023-02-08	2023	14	civil	no	677	o17e02bdb	PP	Partido Popular	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2023-02-08-CD230208	4	0
+ParlaMint-ES_2023-02-08-CD230208.u204	2023-02-08	2023	14	immig	no	677	o26cfe7ee	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2023-02-08-CD230208	4	0
+ParlaMint-ES_2023-02-08-CD230208.u208	2023-02-08	2023	14	immig	no	799	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-08-CD230208	3	1
+ParlaMint-ES_2023-02-08-CD230208.u210	2023-02-08	2023	14	immig	no	30	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-08-CD230208	0	0
+ParlaMint-ES_2023-02-08-CD230208.u212	2023-02-08	2023	14	immig	no	378	oe3ce1a54	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-08-CD230208	0	0
+ParlaMint-ES_2023-02-14-CD230214.u30	2023-02-14	2023	14	inter	no	1475	of40c62cf	UP	Unidas Podemos	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-14-CD230214	2	0
+ParlaMint-ES_2023-02-14-CD230214.u36	2023-02-14	2023	14	immig	no	786	o0d09f7ee	EAJ-PNV	Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco	Opposition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-14-CD230214	1	0
+ParlaMint-ES_2023-02-14-CD230214.u56	2023-02-14	2023	14	immig	no	919	o13c45ef2	PSOE	Partido Socialista Obrero Español	Coalition	Diputado/a	notMinister	M	ParlaMint-ES_2023-02-14-CD230214	2	0
+ParlaMint-ES_2023-02-21-CD230221.u47	2023-02-21	2023	14	civil	no	951	o56414acf	ERC-S	Esquerra Republicana de Catalunya - Sobiranistes	Opposition	Diputado/a	notMinister	F	ParlaMint-ES_2023-02-21-CD230221	2	0

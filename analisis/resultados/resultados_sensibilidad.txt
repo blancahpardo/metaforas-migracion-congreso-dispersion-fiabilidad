@@ -1,0 +1,56 @@
+== Sensibilidad: presión en amenaza
+Amenaza + presión                                            A=53 (8.5) B=122 (23.4) RT=2.77 [2.01-3.82] G2=42.2 p=8.27e-11
+Gestión sin presión                                          A=144 (23.0) B=54 (10.4) RT=0.45 [0.33-0.62] G2=27.5 p=1.56e-07
+== Gestión sin mercancía vs amenaza (todo el periodo)
+ gestión sin mercancía 183 16.0 amenaza 123 10.7 cociente 1.49
+Gestión sin mercancía                                        A=113 (18.0) B=70 (13.4) RT=0.75 [0.55-1.00] G2=3.8 p=0.0508
+== Formas marginales en amenaza: Counter({'contingente': 1, 'mano de obra barata': 1, 'goteo': 1})
+== Canarias sin Vox (amenaza)
+Canarias vs resto sin Vox, periodo=todo                      no=47 (5.5) si=16 (9.4) RT=1.71 [0.97-3.02] G2=3.2 p=0.0756
+Canarias vs resto sin Vox, periodo=A                         no=14 (2.6) si=5 (5.9) RT=2.25 [0.81-6.24] G2=2.1 p=0.148
+Canarias vs resto sin Vox, periodo=B                         no=33 (10.1) si=11 (12.8) RT=1.27 [0.64-2.50] G2=0.4 p=0.507
+== Hospitalidad Canarias por periodo
+H Canarias vs resto A                                        no=165 (30.5) si=13 (15.3) RT=0.50 [0.29-0.88] G2=7.0 p=0.00821
+H Canarias vs resto B                                        no=26 (6.7) si=6 (4.5) RT=0.67 [0.28-1.64] G2=0.8 p=0.363
+== Hospitalidad por condición Gobierno/oposición
+H Coalition                                                  A=28 (13.0) B=14 (6.6) RT=0.51 [0.27-0.96] G2=4.6 p=0.0327
+H Opposition                                                 A=150 (36.9) B=15 (5.3) RT=0.14 [0.09-0.25] G2=83.8 p=5.37e-20
+== Hospitalidad sin intervenciones sobre reubicación/reasentamiento/cuotas
+ intervenciones con reubicación: 144 palabras 207813
+H sin reubicación                                            A=80 (17.8) B=27 (5.5) RT=0.31 [0.20-0.48] G2=32.1 p=1.48e-08
+H sin reubicación ni Ucrania                                 A=79 (19.0) B=15 (3.8) RT=0.20 [0.12-0.35] G2=44.1 p=3.08e-11
+== Hospitalidad por grupo (todos con palabras en ambos periodos)
+  PSOE         A= 45 (  25.1) B= 11 (   6.4) palabras=179637/173053
+  PP           A= 28 (  15.3) B=  1 (   2.7) palabras=182453/36982
+  Vox          A=  0 (   0.0) B=  2 (   1.8) palabras=6765/108407
+  EAJ-PNV      A=  5 (  10.5) B=  2 (   7.7) palabras=47504/25840
+  UP           A= 12 (  30.4) B=  3 (   9.9) palabras=39428/30190
+  Cs           A=  5 (  15.1) B=  1 (   4.3) palabras=33022/23440
+  EH Bildu     A=  6 ( 100.2) B=  2 (  10.0) palabras=5987/19934
+== Menciones 2020-2023 por grupo y función
+  orden comprobado: c00003 c00921
+  B por grupo: [('PSOE', 12), ('EAJ-PNV', 8), ('UP', 8), ('Vox', 5), ('ECP-GeC', 4), ('JxCat-Junts', 3), ('PP', 3), ('Cs', 3), ('Más País-Equo', 2), ('EH Bildu', 2), ('ERC-S', 2), ('-', 1)]
+  B rechazo por grupo: [('PSOE', 11), ('UP', 8), ('EAJ-PNV', 7), ('ECP-GeC', 4), ('JxCat-Junts', 3), ('Cs', 2), ('Más País-Equo', 2), ('EH Bildu', 2), ('ERC-S', 2), ('-', 1)]
+  funciones por periodo: Counter({('B', 'R'): 42, ('A', 'R'): 25, ('A', 'C'): 11, ('B', 'C'): 7, ('A', 'D'): 6, ('B', 'D'): 4})
+  amenaza B no Vox por grupo: [('PSOE', 17), ('PP', 15), ('Cs', 4), ('PP-Foro', 4), ('UP', 2), ('CCa-PNC-NC', 1), ('EAJ-PNV', 1)]
+  amenaza B no Vox léxico ataque: 28
+== Bootstrap por oradores (RT amenaza)
+  IC: [ 3.05  5.79 11.24]
+== Cambios de código: primera pasada vs definitivo
+  diferencias: 23 documentadas en cambios_revision.tsv: 23 no documentadas: []
+== Absolutos por año (amenaza, gestión, H)
+  2015: amenaza=7 gestión=53 H=51
+  2016: amenaza=3 gestión=17 H=37
+  2017: amenaza=0 gestión=23 H=54
+  2018: amenaza=8 gestión=77 H=36
+  2019: amenaza=3 gestión=6 H=0
+  2020: amenaza=19 gestión=9 H=3
+  2021: amenaza=21 gestión=22 H=4
+  2022: amenaza=62 gestión=42 H=23
+  2023: amenaza=0 gestión=1 H=2
+== Referentes: sin las intervenciones que solo entran en el subcorpus por extranjero/irregular
+ intervenciones que salen: 114
+Amenaza, referentes estrictos                                A=21 (3.8) B=97 (22.4) RT=5.82 [3.63-9.33] G2=72.3 p=1.89e-17
+Gestión, referentes estrictos                                A=175 (32.0) B=73 (16.9) RT=0.53 [0.40-0.69] G2=22.9 p=1.7e-06
+Menciones, referentes estrictos                              A=42 (7.7) B=50 (11.5) RT=1.50 [1.00-2.26] G2=3.8 p=0.0518
+H, referentes estrictos                                      A=177 (32.4) B=31 (7.2) RT=0.22 [0.15-0.32] G2=82.2 p=1.26e-19

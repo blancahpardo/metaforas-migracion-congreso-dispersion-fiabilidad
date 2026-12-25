@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si utiliza este conjunto de datos, cítelo como se indica a continuación."
+title: "Metáforas de la migración en el Congreso de los Diputados (2015-2023): dispersión por oradores y grupos, función de las menciones y fiabilidad"
+abstract: "Continuación del conjunto de datos «Metáforas de la migración en el Congreso de los Diputados (2015-2023)» (https://doi.org/10.5281/zenodo.25397967). A partir de los mismos 928 candidatos codificados (557 metafóricos y 371 de la categoría de control) de ParlaMint-ES 5.0, añade el cruce con el grupo parlamentario y el orador seudonimizado, los contrastes entre periodos con G², razón de tasas, corrección de Holm y remuestreo por sesiones y oradores, las pruebas de sensibilidad, la función de las 95 menciones, la estimación de la exhaustividad del detector y un test-retest intracodificadora de 80 casos."
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+keywords:
+  - migración
+  - metáfora
+  - discurso parlamentario
+  - Congreso de los Diputados
+  - Canarias
+  - ParlaMint
+  - lingüística de corpus
+  - fiabilidad intracodificador
+authors:
+  - family-names: "Hernández Pardo"
+    given-names: "Blanca"
+    affiliation: "Universidad Pontificia Comillas"
+    email: "bhpardo@comillas.edu"
+    orcid: "https://orcid.org/0000-0001-9005-7577"
